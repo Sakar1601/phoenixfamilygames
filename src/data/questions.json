@@ -1,0 +1,3025 @@
+{
+  "meta": {
+    "title": "Satsang Game Night question bank",
+    "note": "Options are shuffled by the app. 'answer' is the index of the correct option BEFORE shuffling. Satsang and Mandir items must be approved by a reviewer before the event."
+  },
+  "questions": [
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "What is 20% of 150?",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "answer": 1,
+      "explain": "10% of 150 is 15, so 20% is 30.",
+      "id": "Q001",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "A $40 item is on sale for 25% off. What do you pay?",
+      "options": [
+        "$25",
+        "$30",
+        "$32",
+        "$35"
+      ],
+      "answer": 1,
+      "explain": "25% of 40 is 10, so you pay $30.",
+      "id": "Q002",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "What is 15 × 12?",
+      "options": [
+        "150",
+        "165",
+        "180",
+        "195"
+      ],
+      "answer": 2,
+      "explain": "15 × 12 = 150 + 30 = 180.",
+      "id": "Q003",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "4 samosas cost $6. How much do 12 samosas cost?",
+      "options": [
+        "$12",
+        "$15",
+        "$18",
+        "$24"
+      ],
+      "answer": 2,
+      "explain": "12 is three times 4, so the cost is 3 × $6 = $18.",
+      "id": "Q004",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "You pay $50 for a bill of $37. How much change do you get?",
+      "options": [
+        "$11",
+        "$12",
+        "$13",
+        "$15"
+      ],
+      "answer": 2,
+      "explain": "50 − 37 = 13.",
+      "id": "Q005",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "What is three quarters of 80?",
+      "options": [
+        "50",
+        "55",
+        "60",
+        "64"
+      ],
+      "answer": 2,
+      "explain": "A quarter of 80 is 20, so three quarters is 60.",
+      "id": "Q006",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "What is 7 × 13?",
+      "options": [
+        "81",
+        "87",
+        "91",
+        "93"
+      ],
+      "answer": 2,
+      "explain": "7 × 13 = 70 + 21 = 91.",
+      "id": "Q007",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "A car travels at 60 miles per hour for 3 hours. How far does it go?",
+      "options": [
+        "120 miles",
+        "150 miles",
+        "180 miles",
+        "200 miles"
+      ],
+      "answer": 2,
+      "explain": "60 × 3 = 180 miles.",
+      "id": "Q008",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 2,
+      "q": "What is one third of 90, plus half of 40?",
+      "options": [
+        "40",
+        "50",
+        "55",
+        "60"
+      ],
+      "answer": 1,
+      "explain": "One third of 90 is 30 and half of 40 is 20, so the total is 50.",
+      "id": "Q009",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "A catered dinner costs $8 a plate. What is the total for 45 plates?",
+      "options": [
+        "$320",
+        "$350",
+        "$360",
+        "$380"
+      ],
+      "answer": 2,
+      "explain": "45 × 8 = 360.",
+      "id": "Q010",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "What is 1,000 minus 357?",
+      "options": [
+        "633",
+        "643",
+        "653",
+        "743"
+      ],
+      "answer": 1,
+      "explain": "1,000 − 357 = 643.",
+      "id": "Q011",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 2,
+      "q": "A shop offers 'buy 2, get 1 free' on $5 items. What do you pay for 9 items?",
+      "options": [
+        "$25",
+        "$30",
+        "$35",
+        "$45"
+      ],
+      "answer": 1,
+      "explain": "For every 3 items you pay for 2, so 9 items means paying for 6. That is 6 × $5 = $30.",
+      "id": "Q012",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "A $60 purchase has 10% tax added. What is the total?",
+      "options": [
+        "$64",
+        "$65",
+        "$66",
+        "$70"
+      ],
+      "answer": 2,
+      "explain": "10% of 60 is 6, so the total is $66.",
+      "id": "Q013",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Maths",
+      "difficulty": 1,
+      "q": "What is 12% of 50?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "10% of 50 is 5 and 2% is 1, so 12% is 6.",
+      "id": "Q014",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 1,
+      "q": "What comes next?  3, 6, 12, 24, ?",
+      "options": [
+        "36",
+        "48",
+        "30",
+        "54"
+      ],
+      "answer": 1,
+      "explain": "Each number doubles: 3, 6, 12, 24, 48.",
+      "id": "Q015",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 1,
+      "q": "What comes next?  2, 5, 8, 11, ?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "Each number goes up by 3, so 11 + 3 = 14.",
+      "id": "Q016",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 1,
+      "q": "What comes next?  1, 4, 9, 16, 25, ?",
+      "options": [
+        "30",
+        "34",
+        "36",
+        "49"
+      ],
+      "answer": 2,
+      "explain": "These are square numbers: 6 × 6 = 36.",
+      "id": "Q017",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 2,
+      "q": "What comes next?  1, 1, 2, 3, 5, 8, ?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "answer": 2,
+      "explain": "Each number is the sum of the two before it: 5 + 8 = 13.",
+      "id": "Q018",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 2,
+      "q": "What comes next?  1, 3, 6, 10, 15, ?",
+      "options": [
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "answer": 2,
+      "explain": "The gaps grow by 1: +2, +3, +4, +5, then +6. So 15 + 6 = 21.",
+      "id": "Q019",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 2,
+      "q": "What comes next?  2, 3, 5, 7, 11, ?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 1,
+      "explain": "These are prime numbers. The next prime after 11 is 13.",
+      "id": "Q020",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 1,
+      "q": "What comes next?  100, 91, 82, 73, ?",
+      "options": [
+        "62",
+        "63",
+        "64",
+        "65"
+      ],
+      "answer": 2,
+      "explain": "Each number drops by 9, so 73 − 9 = 64.",
+      "id": "Q021",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Number sequence",
+      "difficulty": 1,
+      "q": "What comes next?  5, 10, 20, 40, ?",
+      "options": [
+        "60",
+        "70",
+        "80",
+        "90"
+      ],
+      "answer": 2,
+      "explain": "Each number doubles, so 40 × 2 = 80.",
+      "id": "Q022",
+      "status": "Script-verified"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 3,
+      "q": "A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost?",
+      "options": [
+        "$0.10",
+        "$0.05",
+        "$0.15",
+        "$0.01"
+      ],
+      "answer": 1,
+      "explain": "If the ball is $0.05, the bat is $1.05 and the total is $1.10.",
+      "id": "Q023",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 3,
+      "q": "Lily pads on a lake double in size every day, and they cover the whole lake on day 48. On which day did they cover half the lake?",
+      "options": [
+        "Day 24",
+        "Day 40",
+        "Day 46",
+        "Day 47"
+      ],
+      "answer": 3,
+      "explain": "Doubling in one day takes half the lake to the full lake, so half was covered on day 47.",
+      "id": "Q024",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 2,
+      "q": "You are in a race and overtake the person in second place. What position are you in now?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "It depends"
+      ],
+      "answer": 1,
+      "explain": "You take over second place. The leader is still ahead of you.",
+      "id": "Q025",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 2,
+      "q": "If the day before yesterday was Friday, what day is it tomorrow?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer": 1,
+      "explain": "Yesterday was Saturday and today is Sunday, so tomorrow is Monday.",
+      "id": "Q026",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 2,
+      "q": "Raj is taller than Mit. Mit is taller than Dev. Sam is shorter than Dev. Who is the second tallest?",
+      "options": [
+        "Raj",
+        "Mit",
+        "Dev",
+        "Sam"
+      ],
+      "answer": 1,
+      "explain": "The order from tallest is Raj, Mit, Dev, Sam. Mit is second.",
+      "id": "Q027",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 2,
+      "q": "I have keys but no locks. I have space but no room. You can enter, but you cannot go outside. What am I?",
+      "options": [
+        "A keyboard",
+        "A piano",
+        "A house",
+        "A safe"
+      ],
+      "answer": 0,
+      "explain": "A keyboard has keys, a Space bar and an Enter key.",
+      "id": "Q028",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 1,
+      "q": "How many months of the year have at least 28 days?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "12"
+      ],
+      "answer": 3,
+      "explain": "Every month has at least 28 days, so the answer is all 12.",
+      "id": "Q029",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 3,
+      "q": "A clock takes 5 seconds to strike 6. How long does it take to strike 12?",
+      "options": [
+        "10 seconds",
+        "11 seconds",
+        "12 seconds",
+        "13 seconds"
+      ],
+      "answer": 1,
+      "explain": "Six strikes have 5 gaps of 1 second each. Twelve strikes have 11 gaps, so 11 seconds.",
+      "id": "Q030",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Logic",
+      "difficulty": 2,
+      "q": "Which number does not belong?  16, 25, 48, 49",
+      "options": [
+        "16",
+        "25",
+        "48",
+        "49"
+      ],
+      "answer": 2,
+      "explain": "16, 25 and 49 are perfect squares. 48 is not.",
+      "id": "Q031",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Which Indian state has the longest coastline?",
+      "options": [
+        "Tamil Nadu",
+        "Gujarat",
+        "Maharashtra",
+        "Andhra Pradesh"
+      ],
+      "answer": 1,
+      "explain": "Gujarat has the longest coastline of any Indian state, at about 1,600 km.",
+      "id": "Q032",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "The Battle of Plassey was fought in which year?",
+      "options": [
+        "1707",
+        "1757",
+        "1764",
+        "1857"
+      ],
+      "answer": 1,
+      "explain": "The Battle of Plassey took place in 1757.",
+      "id": "Q033",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Who wrote 'The Discovery of India'?",
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Rabindranath Tagore",
+        "S. Radhakrishnan"
+      ],
+      "answer": 1,
+      "explain": "Jawaharlal Nehru wrote it in 1944 while in prison.",
+      "id": "Q034",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Which river is known as the 'Sorrow of Bihar' because of its floods?",
+      "options": [
+        "Gandak",
+        "Kosi",
+        "Son",
+        "Ghaghara"
+      ],
+      "answer": 1,
+      "explain": "The Kosi is called the Sorrow of Bihar.",
+      "id": "Q035",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Which is the largest lake in the world by surface area?",
+      "options": [
+        "Lake Superior",
+        "Lake Victoria",
+        "Caspian Sea",
+        "Lake Baikal"
+      ],
+      "answer": 2,
+      "explain": "The Caspian Sea is the largest enclosed body of water, and is counted as a lake.",
+      "id": "Q036",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Who was the first Indian to win a Nobel Prize?",
+      "options": [
+        "Rabindranath Tagore",
+        "C. V. Raman",
+        "Amartya Sen",
+        "Mother Teresa"
+      ],
+      "answer": 0,
+      "explain": "Tagore won the Nobel Prize in Literature in 1913.",
+      "id": "Q037",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Who discovered penicillin?",
+      "options": [
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Robert Koch",
+        "Joseph Lister"
+      ],
+      "answer": 1,
+      "explain": "Alexander Fleming discovered penicillin in 1928.",
+      "id": "Q038",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Which is the longest river in Asia?",
+      "options": [
+        "Yangtze",
+        "Yellow River",
+        "Mekong",
+        "Ganga"
+      ],
+      "answer": 0,
+      "explain": "The Yangtze in China is the longest river in Asia.",
+      "id": "Q039",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "In which year did India become a republic?",
+      "options": [
+        "1947",
+        "1948",
+        "1950",
+        "1952"
+      ],
+      "answer": 2,
+      "explain": "The Constitution came into effect on 26 January 1950.",
+      "id": "Q040",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Who is known as the 'Iron Man of India'?",
+      "options": [
+        "Sardar Vallabhbhai Patel",
+        "Jawaharlal Nehru",
+        "Subhas Chandra Bose",
+        "Lal Bahadur Shastri"
+      ],
+      "answer": 0,
+      "explain": "Sardar Patel earned the title for uniting the princely states.",
+      "id": "Q041",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Who captained India to its first Cricket World Cup win in 1983?",
+      "options": [
+        "Sunil Gavaskar",
+        "Kapil Dev",
+        "Mohinder Amarnath",
+        "Ravi Shastri"
+      ],
+      "answer": 1,
+      "explain": "Kapil Dev led India to victory at Lord's in 1983.",
+      "id": "Q042",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "In which year did Gandhiji lead the Dandi March?",
+      "options": [
+        "1919",
+        "1930",
+        "1942",
+        "1947"
+      ],
+      "answer": 1,
+      "explain": "The Dandi March, or Salt March, took place in 1930.",
+      "id": "Q043",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Who wrote the national song 'Vande Mataram'?",
+      "options": [
+        "Rabindranath Tagore",
+        "Bankim Chandra Chatterjee",
+        "Muhammad Iqbal",
+        "Subramania Bharati"
+      ],
+      "answer": 1,
+      "explain": "Bankim Chandra Chatterjee wrote it, and it appeared in his novel Anandamath.",
+      "id": "Q044",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Which Prime Minister gave the slogan 'Jai Jawan, Jai Kisan'?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Lal Bahadur Shastri",
+        "Indira Gandhi",
+        "Morarji Desai"
+      ],
+      "answer": 1,
+      "explain": "Lal Bahadur Shastri gave this slogan in 1965.",
+      "id": "Q045",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Which is the smallest Indian state by area?",
+      "options": [
+        "Sikkim",
+        "Goa",
+        "Tripura",
+        "Mizoram"
+      ],
+      "answer": 1,
+      "explain": "Goa is the smallest state by area.",
+      "id": "Q046",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 1,
+      "q": "Which US state is nicknamed 'The Grand Canyon State'?",
+      "options": [
+        "Nevada",
+        "Utah",
+        "Arizona",
+        "Colorado"
+      ],
+      "answer": 2,
+      "explain": "Arizona is the Grand Canyon State.",
+      "id": "Q047",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Which giant cactus is the symbol of Arizona and the Sonoran Desert?",
+      "options": [
+        "Saguaro",
+        "Barrel cactus",
+        "Cholla",
+        "Organ pipe"
+      ],
+      "answer": 0,
+      "explain": "The tall, armed saguaro is the icon of Arizona.",
+      "id": "Q048",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 1,
+      "q": "The Statue of Liberty was a gift to the United States from which country?",
+      "options": [
+        "France",
+        "Britain",
+        "Spain",
+        "Italy"
+      ],
+      "answer": 0,
+      "explain": "France gave the statue in 1886.",
+      "id": "Q049",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Which is the third-highest mountain in the world?",
+      "options": [
+        "Kangchenjunga",
+        "K2",
+        "Lhotse",
+        "Makalu"
+      ],
+      "answer": 0,
+      "explain": "Kangchenjunga on the India-Nepal border is the third highest.",
+      "id": "Q050",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Who was the first Indian to win an individual Olympic gold medal?",
+      "options": [
+        "Abhinav Bindra",
+        "Rajyavardhan Rathore",
+        "Neeraj Chopra",
+        "Leander Paes"
+      ],
+      "answer": 0,
+      "explain": "Abhinav Bindra won shooting gold at the 2008 Beijing Olympics.",
+      "id": "Q051",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 1,
+      "q": "For how many days did the Mahabharat war at Kurukshetra last?",
+      "options": [
+        "10",
+        "14",
+        "18",
+        "21"
+      ],
+      "answer": 2,
+      "explain": "The war lasted 18 days.",
+      "id": "Q052",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 1,
+      "q": "For how many years was Lord Ram in exile?",
+      "options": [
+        "7",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "Ram spent 14 years in exile.",
+      "id": "Q053",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Who was the mother of Hanumanji?",
+      "options": [
+        "Anjana",
+        "Kaushalya",
+        "Sumitra",
+        "Kunti"
+      ],
+      "answer": 0,
+      "explain": "Hanumanji's mother was Anjana.",
+      "id": "Q054",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 1,
+      "q": "How many Kaurava brothers were there?",
+      "options": [
+        "50",
+        "99",
+        "100",
+        "101"
+      ],
+      "answer": 2,
+      "explain": "Dhritarashtra and Gandhari had 100 sons.",
+      "id": "Q055",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "What was the name of Arjuna's famous bow?",
+      "options": [
+        "Gandiva",
+        "Kodanda",
+        "Pinaka",
+        "Sharanga"
+      ],
+      "answer": 0,
+      "explain": "Arjuna's bow was called Gandiva.",
+      "id": "Q056",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 1,
+      "q": "Who is traditionally regarded as the author of the Mahabharat?",
+      "options": [
+        "Valmiki",
+        "Ved Vyas",
+        "Tulsidas",
+        "Kalidas"
+      ],
+      "answer": 1,
+      "explain": "Maharshi Ved Vyas composed the Mahabharat.",
+      "id": "Q057",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 1,
+      "q": "Who was the mother of Lord Ram?",
+      "options": [
+        "Kaikeyi",
+        "Sumitra",
+        "Kaushalya",
+        "Mandodari"
+      ],
+      "answer": 2,
+      "explain": "Kaushalya was Ram's mother.",
+      "id": "Q058",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Lord Ram is regarded as which avatar of Vishnu?",
+      "options": [
+        "Fifth",
+        "Sixth",
+        "Seventh",
+        "Eighth"
+      ],
+      "answer": 2,
+      "explain": "Ram is the seventh avatar. Krishna is the eighth.",
+      "id": "Q059",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Which is the oldest of the four Vedas?",
+      "options": [
+        "Rigveda",
+        "Yajurveda",
+        "Samaveda",
+        "Atharvaveda"
+      ],
+      "answer": 0,
+      "explain": "The Rigveda is the oldest.",
+      "id": "Q060",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Which of the 12 Jyotirlingas is located at Prabhas Patan in Gujarat?",
+      "options": [
+        "Somnath",
+        "Mahakaleshwar",
+        "Omkareshwar",
+        "Kedarnath"
+      ],
+      "answer": 0,
+      "explain": "Somnath is in Prabhas Patan, Gujarat.",
+      "id": "Q061",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "In which present-day Indian state is Kurukshetra?",
+      "options": [
+        "Haryana",
+        "Punjab",
+        "Uttar Pradesh",
+        "Rajasthan"
+      ],
+      "answer": 0,
+      "explain": "Kurukshetra is in Haryana.",
+      "id": "Q062",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Who was the guru of both the Pandavas and the Kauravas in archery?",
+      "options": [
+        "Dronacharya",
+        "Kripacharya",
+        "Parashurama",
+        "Vashishtha"
+      ],
+      "answer": 0,
+      "explain": "Dronacharya taught both families.",
+      "id": "Q063",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Who was Draupadi's father?",
+      "options": [
+        "Drupad",
+        "Virata",
+        "Shalya",
+        "Dhritarashtra"
+      ],
+      "answer": 0,
+      "explain": "Draupadi was the daughter of King Drupad of Panchala.",
+      "id": "Q064",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Who was the king of Anga and a close friend of Duryodhana?",
+      "options": [
+        "Karna",
+        "Shakuni",
+        "Ashwatthama",
+        "Jayadratha"
+      ],
+      "answer": 0,
+      "explain": "Karna was made king of Anga by Duryodhana.",
+      "id": "Q065",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "From whom did Nilkanth Varni learn Ashtang Yoga during his journey?",
+      "options": [
+        "Gopal Yogi",
+        "Ramanand Swami",
+        "Muktanand Swami",
+        "Gunatitanand Swami"
+      ],
+      "answer": 0,
+      "explain": "Nilkanth Varni stayed with Gopal Yogi and mastered Ashtang Yoga.",
+      "id": "Q066",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At which village did Nilkanth Varni end his journey and meet Muktanand Swami?",
+      "options": [
+        "Loj",
+        "Piplana",
+        "Gadhada",
+        "Vartal"
+      ],
+      "answer": 0,
+      "explain": "He met Muktanand Swami at Loj, where his long journey ended.",
+      "id": "Q067",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "In which year did Nilkanth Varni receive diksha at Piplana?",
+      "options": [
+        "1792",
+        "1799",
+        "1800",
+        "1826"
+      ],
+      "answer": 2,
+      "explain": "He received diksha from Ramanand Swami in 1800.",
+      "id": "Q068",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "For about 40 years Gunatitanand Swami served as mahant of which mandir?",
+      "options": [
+        "Vadtal",
+        "Ahmedabad",
+        "Junagadh",
+        "Gadhada"
+      ],
+      "answer": 2,
+      "explain": "Gunatitanand Swami served as mahant of the Junagadh mandir.",
+      "id": "Q069",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "In which town did Gunatitanand Swami pass away in 1867?",
+      "options": [
+        "Gondal",
+        "Junagadh",
+        "Gadhada",
+        "Vadtal"
+      ],
+      "answer": 0,
+      "explain": "He passed away in Gondal, where Akshar Deri now stands.",
+      "id": "Q070",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At what age was Pramukh Swami Maharaj appointed president of BAPS by Yogiji Maharaj in 1950?",
+      "options": [
+        "22",
+        "28",
+        "35",
+        "40"
+      ],
+      "answer": 1,
+      "explain": "He was appointed president at the age of 28.",
+      "id": "Q071",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Mahant Swami Maharaj was born in which city?",
+      "options": [
+        "Jabalpur",
+        "Ahmedabad",
+        "Mumbai",
+        "Rajkot"
+      ],
+      "answer": 0,
+      "explain": "Mahant Swami Maharaj was born in Jabalpur, Madhya Pradesh, in 1933.",
+      "id": "Q072",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "What was Gunatitanand Swami's childhood name?",
+      "options": [
+        "Mulji",
+        "Narayan",
+        "Dungar",
+        "Jina"
+      ],
+      "answer": 0,
+      "explain": "He was born as Mulji in Bhadra.",
+      "id": "Q073",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Which of these mandirs was NOT built by Bhagwan Swaminarayan himself?",
+      "options": [
+        "Vadtal",
+        "Dholera",
+        "Junagadh",
+        "Bochasan"
+      ],
+      "answer": 3,
+      "explain": "Bochasan's mandir was built by Shastriji Maharaj in 1907.",
+      "id": "Q074",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "Before it was known as the Swaminarayan Sampraday, the fellowship led by Ramanand Swami was called what?",
+      "options": [
+        "Uddhav Sampraday",
+        "Vallabh Sampraday",
+        "Ramanuj Sampraday",
+        "Madhva Sampraday"
+      ],
+      "answer": 0,
+      "explain": "Ramanand Swami's fellowship was known as the Uddhav Sampraday.",
+      "id": "Q075",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At which place were the most Vachanamrut discourses given?",
+      "options": [
+        "Gadhada",
+        "Sarangpur",
+        "Vartal",
+        "Loya"
+      ],
+      "answer": 0,
+      "explain": "Gadhada has the largest number of discourses, across its three sections.",
+      "id": "Q076",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "What was Shastriji Maharaj's name as a sadhu?",
+      "options": [
+        "Yagnapurushdas",
+        "Narayanswarupdas",
+        "Keshavjivandas",
+        "Gunatitanand"
+      ],
+      "answer": 0,
+      "explain": "Shastriji Maharaj was known as Yagnapurushdas Swami as a sadhu.",
+      "id": "Q077",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "Which paramhansa, famous for his kirtans, also designed Swaminarayan mandirs?",
+      "options": [
+        "Brahmanand Swami",
+        "Nishkulanand Swami",
+        "Premanand Swami",
+        "Gopalanand Swami"
+      ],
+      "answer": 0,
+      "explain": "Brahmanand Swami was a poet-saint and also an architect of the early mandirs.",
+      "id": "Q078",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "Among the five virtues (Nishkam, Nirlobh, Niswad, Nisneh and Nirman), which one means being free from attachment to taste?",
+      "options": [
+        "Nishkam",
+        "Nirlobh",
+        "Niswad",
+        "Nisneh"
+      ],
+      "answer": 2,
+      "explain": "Niswad means freedom from attachment to taste.",
+      "id": "Q079",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "In which year did Mahant Swami Maharaj become the guru of BAPS?",
+      "options": [
+        "2005",
+        "2012",
+        "2016",
+        "2020"
+      ],
+      "answer": 2,
+      "explain": "He became guru after Pramukh Swami Maharaj passed away in 2016.",
+      "id": "Q080",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "In which year was the BAPS Swaminarayan Akshardham in Robbinsville, New Jersey consecrated?",
+      "options": [
+        "2015",
+        "2019",
+        "2023",
+        "2025"
+      ],
+      "answer": 2,
+      "explain": "The Robbinsville Akshardham was consecrated in October 2023.",
+      "id": "Q081",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 2,
+      "q": "On which festival day was Bhagwan Swaminarayan born?",
+      "options": [
+        "Ram Navami",
+        "Janmashtami",
+        "Hanuman Jayanti",
+        "Diwali"
+      ],
+      "answer": 0,
+      "explain": "He was born on Ram Navami, in 1781.",
+      "id": "Q082",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "What was the name of Bhagwan Swaminarayan's elder brother?",
+      "options": [
+        "Rampratapji",
+        "Ichcharamji",
+        "Raghuvirji",
+        "Ayodhyaprasadji"
+      ],
+      "answer": 0,
+      "explain": "His elder brother was Rampratapji. Ichcharamji was his younger brother.",
+      "id": "Q083",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 2,
+      "q": "In which year was Bhagwan Swaminarayan born?",
+      "options": [
+        "1731",
+        "1781",
+        "1801",
+        "1830"
+      ],
+      "answer": 1,
+      "explain": "He was born in 1781 in Chhapaiya.",
+      "id": "Q084",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At Gadhada, whose darbar (courtyard) became Bhagwan Swaminarayan's main home?",
+      "options": [
+        "Dada Khachar",
+        "Jivuba",
+        "Lakshmibai",
+        "Ramdas"
+      ],
+      "answer": 0,
+      "explain": "Dada Khachar's darbar was his home at Gadhada.",
+      "id": "Q085",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Which river flows beside Gadhada, where Bhagwan Swaminarayan often bathed?",
+      "options": [
+        "Ghela",
+        "Sabarmati",
+        "Narmada",
+        "Tapi"
+      ],
+      "answer": 0,
+      "explain": "The Ghela river flows by Gadhada.",
+      "id": "Q086",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "On which festival day was the Shikshapatri written?",
+      "options": [
+        "Vasant Panchami",
+        "Diwali",
+        "Ram Navami",
+        "Maha Shivratri"
+      ],
+      "answer": 0,
+      "explain": "The Shikshapatri was written on Vasant Panchami in 1826.",
+      "id": "Q087",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Who wrote the biography 'Satsangi Jivan'?",
+      "options": [
+        "Shatanand Muni",
+        "Nishkulanand Swami",
+        "Muktanand Swami",
+        "Premanand Swami"
+      ],
+      "answer": 0,
+      "explain": "Satsangi Jivan was written by Shatanand Muni.",
+      "id": "Q088",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Who wrote 'Bhaktachintamani', a poetic life of Bhagwan Swaminarayan?",
+      "options": [
+        "Nishkulanand Swami",
+        "Shatanand Muni",
+        "Gopalanand Swami",
+        "Brahmanand Swami"
+      ],
+      "answer": 0,
+      "explain": "Nishkulanand Swami wrote Bhaktachintamani.",
+      "id": "Q089",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 2,
+      "q": "In which year was Pramukh Swami Maharaj born?",
+      "options": [
+        "1911",
+        "1921",
+        "1931",
+        "1941"
+      ],
+      "answer": 1,
+      "explain": "He was born in 1921 in Chansad.",
+      "id": "Q090",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At which place did Pramukh Swami Maharaj pass away in 2016?",
+      "options": [
+        "Sarangpur",
+        "Ahmedabad",
+        "Gondal",
+        "Gandhinagar"
+      ],
+      "answer": 0,
+      "explain": "He passed away at Sarangpur.",
+      "id": "Q091",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Yogiji Maharaj was which guru in the BAPS tradition?",
+      "options": [
+        "2nd",
+        "3rd",
+        "4th",
+        "5th"
+      ],
+      "answer": 2,
+      "explain": "The order is Gunatitanand Swami, Bhagatji Maharaj, Shastriji Maharaj, then Yogiji Maharaj as the fourth.",
+      "id": "Q092",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Pramukh Swami Maharaj was which guru in the BAPS tradition?",
+      "options": [
+        "3rd",
+        "4th",
+        "5th",
+        "6th"
+      ],
+      "answer": 2,
+      "explain": "He was the fifth guru, after Yogiji Maharaj.",
+      "id": "Q093",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Mahant Swami Maharaj is which guru in the BAPS tradition?",
+      "options": [
+        "4th",
+        "5th",
+        "6th",
+        "7th"
+      ],
+      "answer": 2,
+      "explain": "He is the sixth guru, after Pramukh Swami Maharaj.",
+      "id": "Q094",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "What was Yogiji Maharaj's name as a sadhu?",
+      "options": [
+        "Gnanjivandas Swami",
+        "Keshavjivandas Swami",
+        "Yagnapurushdas Swami",
+        "Narayanswarupdas Swami"
+      ],
+      "answer": 0,
+      "explain": "Yogiji Maharaj was known as Gnanjivandas Swami.",
+      "id": "Q095",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "What is Mahant Swami Maharaj's name as a sadhu?",
+      "options": [
+        "Keshavjivandas Swami",
+        "Gnanjivandas Swami",
+        "Yagnapurushdas Swami",
+        "Narayanswarupdas Swami"
+      ],
+      "answer": 0,
+      "explain": "His sadhu name is Keshavjivandas Swami.",
+      "id": "Q096",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "In which year was Swaminarayan Akshardham in New Delhi inaugurated?",
+      "options": [
+        "1999",
+        "2005",
+        "2010",
+        "2014"
+      ],
+      "answer": 1,
+      "explain": "The Delhi Akshardham was inaugurated in 2005.",
+      "id": "Q097",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "In which year was Swaminarayan Akshardham in Gandhinagar inaugurated?",
+      "options": [
+        "1985",
+        "1992",
+        "1998",
+        "2005"
+      ],
+      "answer": 1,
+      "explain": "The Gandhinagar Akshardham was inaugurated in 1992.",
+      "id": "Q098",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 2,
+      "q": "In BAPS, what does the 'A' stand for?",
+      "options": [
+        "Akshar",
+        "Anand",
+        "Atma",
+        "Avatar"
+      ],
+      "answer": 0,
+      "explain": "BAPS stands for Bochasanwasi Akshar Purushottam Swaminarayan Sanstha.",
+      "id": "Q099",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "Which of these was NOT one of the four sadhus who compiled the Vachanamrut?",
+      "options": [
+        "Muktanand Swami",
+        "Gopalanand Swami",
+        "Nityanand Swami",
+        "Brahmanand Swami"
+      ],
+      "answer": 3,
+      "explain": "The four compilers were Muktanand, Gopalanand, Nityanand and Shukanand Swami.",
+      "id": "Q100",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Bhagwan Swaminarayan established two seats of leadership (gadis), one at Ahmedabad and one at which other place?",
+      "options": [
+        "Vadtal",
+        "Gadhada",
+        "Junagadh",
+        "Bhuj"
+      ],
+      "answer": 0,
+      "explain": "The two gadis are at Ahmedabad and Vadtal.",
+      "id": "Q101",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "Among the five virtues, which one means humility?",
+      "options": [
+        "Nishkam",
+        "Nirlobh",
+        "Nisneh",
+        "Nirman"
+      ],
+      "answer": 3,
+      "explain": "Nirman means humility, or freedom from ego.",
+      "id": "Q102",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Satsang",
+      "difficulty": 2,
+      "q": "Annakut is celebrated on which day?",
+      "options": [
+        "The day after Diwali",
+        "The day before Diwali",
+        "Dussehra",
+        "Holi"
+      ],
+      "answer": 0,
+      "explain": "Annakut falls on the day after Diwali, the Gujarati New Year.",
+      "id": "Q103",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "showdown",
+      "category": "Maths",
+      "difficulty": 3,
+      "q": "What is 18 × 15?",
+      "options": [
+        "250",
+        "260",
+        "270",
+        "280"
+      ],
+      "answer": 2,
+      "explain": "18 × 15 = 180 + 90 = 270.",
+      "id": "Q104",
+      "status": "Script-verified"
+    },
+    {
+      "use": "showdown",
+      "category": "Maths",
+      "difficulty": 3,
+      "q": "What is 15% of 360?",
+      "options": [
+        "48",
+        "54",
+        "60",
+        "64"
+      ],
+      "answer": 1,
+      "explain": "10% is 36 and 5% is 18, so 15% is 54.",
+      "id": "Q105",
+      "status": "Script-verified"
+    },
+    {
+      "use": "showdown",
+      "category": "Maths",
+      "difficulty": 3,
+      "q": "5 workers finish a job in 10 days. How many days would 2 workers take?",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "50"
+      ],
+      "answer": 1,
+      "explain": "The job is 50 worker-days, and 50 ÷ 2 = 25 days.",
+      "id": "Q106",
+      "status": "Script-verified"
+    },
+    {
+      "use": "showdown",
+      "category": "Logic",
+      "difficulty": 3,
+      "q": "What letter comes next?  O, T, T, F, F, S, S, ?",
+      "options": [
+        "E",
+        "N",
+        "T",
+        "O"
+      ],
+      "answer": 0,
+      "explain": "These are the first letters of One, Two, Three ... so the next is Eight.",
+      "id": "Q107",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "showdown",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "In which year did the Constituent Assembly adopt the Indian Constitution?",
+      "options": [
+        "1946",
+        "1947",
+        "1949",
+        "1950"
+      ],
+      "answer": 2,
+      "explain": "It was adopted on 26 November 1949 and came into force on 26 January 1950.",
+      "id": "Q108",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "showdown",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "What name did Shastriji Maharaj give Shantilal when he gave him bhagwati diksha?",
+      "options": [
+        "Narayanswarupdas Swami",
+        "Keshavjivandas Swami",
+        "Gnanjivandas Swami",
+        "Yagnapurushdas Swami"
+      ],
+      "answer": 0,
+      "explain": "Shantilal became Narayanswarupdas Swami, later known as Pramukh Swami Maharaj.",
+      "id": "Q109",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "showdown",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "What was Pramukh Swami Maharaj's name before he became a sadhu?",
+      "options": [
+        "Shantilal",
+        "Vinu",
+        "Mulji",
+        "Dungar"
+      ],
+      "answer": 0,
+      "explain": "He was born as Shantilal in Chansad in 1921.",
+      "id": "Q110",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "showdown",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At which place did Bhagwan Swaminarayan conclude his earthly life in 1830?",
+      "options": [
+        "Gadhada",
+        "Vadtal",
+        "Ahmedabad",
+        "Loj"
+      ],
+      "answer": 0,
+      "explain": "He concluded his earthly presence at Gadhada in 1830.",
+      "id": "Q111",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L1",
+      "category": "General knowledge",
+      "difficulty": 1,
+      "q": "Which is the largest planet in our solar system?",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Uranus"
+      ],
+      "answer": 1,
+      "explain": "Jupiter is the largest planet.",
+      "id": "Q112",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L1",
+      "category": "General knowledge",
+      "difficulty": 1,
+      "q": "Which Indian city is known as the 'City of Joy'?",
+      "options": [
+        "Mumbai",
+        "Kolkata",
+        "Chennai",
+        "Lucknow"
+      ],
+      "answer": 1,
+      "explain": "Kolkata is called the City of Joy.",
+      "id": "Q113",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L1",
+      "category": "Scriptures & culture",
+      "difficulty": 1,
+      "q": "In which city was Lord Ram born?",
+      "options": [
+        "Mathura",
+        "Ayodhya",
+        "Dwarka",
+        "Kashi"
+      ],
+      "answer": 1,
+      "explain": "Lord Ram was born in Ayodhya.",
+      "id": "Q114",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L1",
+      "category": "Satsang",
+      "difficulty": 2,
+      "q": "What was the name of Bhagwan Swaminarayan's father?",
+      "options": [
+        "Dharmadev",
+        "Ramdev",
+        "Vishnudev",
+        "Harideva"
+      ],
+      "answer": 0,
+      "explain": "His father was Dharmadev.",
+      "id": "Q115",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L1",
+      "category": "Satsang",
+      "difficulty": 2,
+      "q": "What was the name of Bhagwan Swaminarayan's mother?",
+      "options": [
+        "Bhaktimata",
+        "Yashoda",
+        "Kaushalya",
+        "Devaki"
+      ],
+      "answer": 0,
+      "explain": "His mother was Bhaktimata, also known as Premvati.",
+      "id": "Q116",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L2",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Which is the largest Indian state by area?",
+      "options": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "answer": 1,
+      "explain": "Rajasthan is the largest state by area.",
+      "id": "Q117",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L2",
+      "category": "General knowledge",
+      "difficulty": 2,
+      "q": "Who is known as the 'Missile Man of India'?",
+      "options": [
+        "Vikram Sarabhai",
+        "Homi Bhabha",
+        "A. P. J. Abdul Kalam",
+        "C. V. Raman"
+      ],
+      "answer": 2,
+      "explain": "Dr. A. P. J. Abdul Kalam is known as the Missile Man of India.",
+      "id": "Q118",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L2",
+      "category": "Scriptures & culture",
+      "difficulty": 2,
+      "q": "Which herb did Hanumanji carry to save Lakshmanji's life?",
+      "options": [
+        "Sanjivani",
+        "Tulsi",
+        "Ashwagandha",
+        "Brahmi"
+      ],
+      "answer": 0,
+      "explain": "Hanumanji brought the Sanjivani herb, along with the mountain that held it.",
+      "id": "Q119",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L2",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At which place did Bhagwan Swaminarayan write the Shikshapatri in 1826?",
+      "options": [
+        "Vadtal",
+        "Gadhada",
+        "Ahmedabad",
+        "Loj"
+      ],
+      "answer": 0,
+      "explain": "He wrote the Shikshapatri at Vadtal.",
+      "id": "Q120",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L2",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "At what age did Ghanshyam leave home to begin his long journey?",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "He left home at the age of 11.",
+      "id": "Q121",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L3",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "Which Mughal emperor built the Red Fort in Delhi?",
+      "options": [
+        "Akbar",
+        "Shah Jahan",
+        "Aurangzeb",
+        "Humayun"
+      ],
+      "answer": 1,
+      "explain": "Shah Jahan built the Red Fort.",
+      "id": "Q122",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L3",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "How many states does India have?",
+      "options": [
+        "25",
+        "27",
+        "28",
+        "29"
+      ],
+      "answer": 2,
+      "explain": "India has 28 states and 8 union territories.",
+      "id": "Q123",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L3",
+      "category": "Scriptures & culture",
+      "difficulty": 3,
+      "q": "How many chapters are there in the Bhagavad Gita?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "21"
+      ],
+      "answer": 2,
+      "explain": "The Gita has 18 chapters.",
+      "id": "Q124",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L3",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "The Swamini Vato is a collection of the discourses of whom?",
+      "options": [
+        "Gunatitanand Swami",
+        "Gopalanand Swami",
+        "Muktanand Swami",
+        "Nishkulanand Swami"
+      ],
+      "answer": 0,
+      "explain": "Swamini Vato records the discourses of Gunatitanand Swami.",
+      "id": "Q125",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L3",
+      "category": "Satsang",
+      "difficulty": 3,
+      "q": "How many mandirs did Bhagwan Swaminarayan build himself?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Eight"
+      ],
+      "answer": 2,
+      "explain": "He built six: Ahmedabad, Bhuj, Vadtal, Dholera, Junagadh and Gadhada.",
+      "id": "Q126",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L4",
+      "category": "General knowledge",
+      "difficulty": 4,
+      "q": "The Tropic of Cancer passes through how many Indian states?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "It passes through 8 states, from Gujarat to Mizoram.",
+      "id": "Q127",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L4",
+      "category": "General knowledge",
+      "difficulty": 3,
+      "q": "In which year did the Quit India Movement begin?",
+      "options": [
+        "1930",
+        "1940",
+        "1942",
+        "1946"
+      ],
+      "answer": 2,
+      "explain": "It began in August 1942.",
+      "id": "Q128",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L4",
+      "category": "Scriptures & culture",
+      "difficulty": 3,
+      "q": "How many Jyotirlingas are there in India?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 2,
+      "explain": "There are 12 Jyotirlingas.",
+      "id": "Q129",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L4",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "How many discourses does the Vachanamrut contain?",
+      "options": [
+        "212",
+        "273",
+        "365",
+        "108"
+      ],
+      "answer": 1,
+      "explain": "The Vachanamrut compiles 273 discourses.",
+      "id": "Q130",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L4",
+      "category": "Satsang",
+      "difficulty": 4,
+      "q": "Who composed the aarti 'Jai Sadguru Swami'?",
+      "options": [
+        "Muktanand Swami",
+        "Brahmanand Swami",
+        "Premanand Swami",
+        "Nishkulanand Swami"
+      ],
+      "answer": 0,
+      "explain": "The aarti was composed by Muktanand Swami.",
+      "id": "Q131",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L5",
+      "category": "General knowledge",
+      "difficulty": 5,
+      "q": "1729 is the smallest number that can be written as the sum of two cubes in two ways. Which Indian mathematician is linked with this number?",
+      "options": [
+        "Aryabhata",
+        "Srinivasa Ramanujan",
+        "Bhaskaracharya",
+        "Brahmagupta"
+      ],
+      "answer": 1,
+      "explain": "Ramanujan noticed this when G. H. Hardy mentioned the number 1729.",
+      "id": "Q132",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L5",
+      "category": "General knowledge",
+      "difficulty": 4,
+      "q": "What is the deepest known part of Earth's oceans called?",
+      "options": [
+        "Sunda Trench",
+        "Mariana Trench",
+        "Puerto Rico Trench",
+        "Java Trench"
+      ],
+      "answer": 1,
+      "explain": "The Mariana Trench in the Pacific is the deepest.",
+      "id": "Q133",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L5",
+      "category": "Scriptures & culture",
+      "difficulty": 4,
+      "q": "From which sage did Karna learn the use of weapons?",
+      "options": [
+        "Parashurama",
+        "Dronacharya",
+        "Kripacharya",
+        "Vashishtha"
+      ],
+      "answer": 0,
+      "explain": "Karna learned from Parashurama.",
+      "id": "Q134",
+      "status": "Standard fact, spot-check"
+    },
+    {
+      "use": "kbc:L5",
+      "category": "Satsang",
+      "difficulty": 5,
+      "q": "At his diksha in Piplana, Nilkanth Varni received which pair of names?",
+      "options": [
+        "Sahajanand Swami and Narayan Muni",
+        "Ghanshyam and Hari",
+        "Swaminarayan and Sahajanand",
+        "Nilkanth and Varni"
+      ],
+      "answer": 0,
+      "explain": "He was named Sahajanand Swami and Narayan Muni.",
+      "id": "Q135",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "kbc:L5",
+      "category": "Satsang",
+      "difficulty": 5,
+      "q": "Who wrote the Sanskrit commentary called the Swaminarayan Bhashyam?",
+      "options": [
+        "Bhadreshdas Swami",
+        "Gnanjivandas Swami",
+        "Aksharvatsaldas Swami",
+        "Viveksagar Swami"
+      ],
+      "answer": 0,
+      "explain": "Bhadreshdas Swami wrote the Swaminarayan Bhashyam.",
+      "id": "Q136",
+      "status": "Needs reviewer check"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 1,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Shri Swaminarayan Mandir, Neasden, London",
+        "BAPS Mandir, Los Angeles (Chino Hills)",
+        "Swaminarayan Akshardham, New Delhi",
+        "BAPS Mandir, Toronto"
+      ],
+      "answer": 2,
+      "explain": "Swaminarayan Akshardham, New Delhi. Inaugurated in 2005.",
+      "media": "mandir_akshardham_delhi.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q137"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 2,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Atladra",
+        "BAPS Mandir, Sarangpur",
+        "Swaminarayan Akshardham, Gandhinagar",
+        "BAPS Mandir, Gondal"
+      ],
+      "answer": 2,
+      "explain": "Swaminarayan Akshardham, Gandhinagar. Inaugurated in 1992.",
+      "media": "mandir_akshardham_gandhinagar.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q138"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 2,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Shri Swaminarayan Mandir, Neasden, London",
+        "Swaminarayan Akshardham, New Delhi",
+        "BAPS Hindu Mandir, Abu Dhabi",
+        "BAPS Mandir, Atlanta"
+      ],
+      "answer": 0,
+      "explain": "BAPS Shri Swaminarayan Mandir, Neasden, London. Inaugurated in 1995.",
+      "media": "mandir_london.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q139"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 1,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Houston",
+        "BAPS Mandir, Los Angeles (Chino Hills)",
+        "Swaminarayan Akshardham, New Delhi",
+        "BAPS Hindu Mandir, Abu Dhabi"
+      ],
+      "answer": 3,
+      "explain": "BAPS Hindu Mandir, Abu Dhabi. A traditional stone mandir in the UAE, inaugurated in 2024.",
+      "media": "mandir_abu_dhabi.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q140"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 2,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "Akshardham, Robbinsville, New Jersey",
+        "BAPS Mandir, Atlanta",
+        "BAPS Mandir, Chicago",
+        "BAPS Shri Swaminarayan Mandir, Neasden, London"
+      ],
+      "answer": 0,
+      "explain": "Akshardham, Robbinsville, New Jersey. The Robbinsville mandir complex in New Jersey.",
+      "media": "mandir_robbinsville.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q141"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Shri Swaminarayan Mandir, Neasden, London",
+        "BAPS Mandir, Los Angeles (Chino Hills)",
+        "BAPS Mandir, Chicago",
+        "Akshardham, Robbinsville, New Jersey"
+      ],
+      "answer": 1,
+      "explain": "BAPS Mandir, Los Angeles (Chino Hills). Inaugurated in 2012.",
+      "media": "mandir_chino_hills.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q142"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "Swaminarayan Akshardham, New Delhi",
+        "BAPS Shri Swaminarayan Mandir, Neasden, London",
+        "BAPS Mandir, Houston",
+        "BAPS Mandir, Atlanta"
+      ],
+      "answer": 2,
+      "explain": "BAPS Mandir, Houston. Inaugurated in 2004.",
+      "media": "mandir_houston.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q143"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Atlanta",
+        "BAPS Hindu Mandir, Abu Dhabi",
+        "Akshardham, Robbinsville, New Jersey",
+        "BAPS Mandir, Chicago"
+      ],
+      "answer": 3,
+      "explain": "BAPS Mandir, Chicago. Inaugurated in 2004.",
+      "media": "mandir_chicago.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q144"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Toronto",
+        "Akshardham, Robbinsville, New Jersey",
+        "BAPS Mandir, Atlanta",
+        "BAPS Shri Swaminarayan Mandir, Neasden, London"
+      ],
+      "answer": 2,
+      "explain": "BAPS Mandir, Atlanta. Inaugurated in 2007.",
+      "media": "mandir_atlanta.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q145"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Toronto",
+        "Swaminarayan Akshardham, New Delhi",
+        "Akshardham, Robbinsville, New Jersey",
+        "BAPS Mandir, Atlanta"
+      ],
+      "answer": 0,
+      "explain": "BAPS Mandir, Toronto. Inaugurated in 2007.",
+      "media": "mandir_toronto.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q146"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Sarangpur",
+        "BAPS Mandir, Atladra",
+        "BAPS Mandir, Bochasan",
+        "BAPS Mandir, Gondal"
+      ],
+      "answer": 0,
+      "explain": "BAPS Mandir, Sarangpur. Completed by Shastriji Maharaj in 1916.",
+      "media": "mandir_sarangpur.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q147"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 4,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "Swaminarayan Akshardham, Gandhinagar",
+        "BAPS Mandir, Sarangpur",
+        "BAPS Mandir, Gondal",
+        "BAPS Mandir, Atladra"
+      ],
+      "answer": 2,
+      "explain": "BAPS Mandir, Gondal. Built by Shastriji Maharaj in 1934, around the Akshar Deri.",
+      "media": "mandir_gondal.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q148"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 4,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Gondal",
+        "Swaminarayan Akshardham, Gandhinagar",
+        "BAPS Mandir, Bochasan",
+        "BAPS Mandir, Atladra"
+      ],
+      "answer": 3,
+      "explain": "BAPS Mandir, Atladra. Completed by Shastriji Maharaj in 1945.",
+      "media": "mandir_atladra.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q149"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "photo",
+      "q": "Which mandir is shown in this photo?",
+      "options": [
+        "BAPS Mandir, Sarangpur",
+        "BAPS Mandir, Bochasan",
+        "Swaminarayan Akshardham, Gandhinagar",
+        "BAPS Mandir, Gondal"
+      ],
+      "answer": 1,
+      "explain": "BAPS Mandir, Bochasan. The first BAPS mandir, consecrated on 5 June 1907.",
+      "media": "mandir_bochasan.jpg",
+      "media_status": "Needs photo file",
+      "status": "Needs reviewer check",
+      "id": "Q150"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 2,
+      "type": "text",
+      "q": "Which was the very first BAPS mandir, where Shastriji Maharaj consecrated murtis on 5 June 1907?",
+      "options": [
+        "Sarangpur",
+        "Bochasan",
+        "Gondal",
+        "Atladra"
+      ],
+      "answer": 1,
+      "explain": "Bochasan, 1907.",
+      "status": "Needs reviewer check",
+      "id": "Q151"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "text",
+      "q": "Which mandir, built by Shastriji Maharaj in 1934, stands around the Akshar Deri?",
+      "options": [
+        "Gondal",
+        "Gadhada",
+        "Atladra",
+        "Sarangpur"
+      ],
+      "answer": 0,
+      "explain": "Gondal, 1934.",
+      "status": "Needs reviewer check",
+      "id": "Q152"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 4,
+      "type": "text",
+      "q": "Which mandir was Shastriji Maharaj's last, consecrated in 1951?",
+      "options": [
+        "Gadhada",
+        "Gondal",
+        "Atladra",
+        "Bochasan"
+      ],
+      "answer": 0,
+      "explain": "Gadhada, 1951.",
+      "status": "Needs reviewer check",
+      "id": "Q153"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 3,
+      "type": "text",
+      "q": "In which year did Shastriji Maharaj complete the Sarangpur mandir?",
+      "options": [
+        "1907",
+        "1916",
+        "1934",
+        "1945"
+      ],
+      "answer": 1,
+      "explain": "Sarangpur was completed in 1916.",
+      "status": "Needs reviewer check",
+      "id": "Q154"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 4,
+      "type": "text",
+      "q": "In which year did Shastriji Maharaj complete the Atladra mandir?",
+      "options": [
+        "1916",
+        "1934",
+        "1945",
+        "1951"
+      ],
+      "answer": 2,
+      "explain": "Atladra was completed in 1945.",
+      "status": "Needs reviewer check",
+      "id": "Q155"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 2,
+      "type": "text",
+      "q": "In shikharbaddha mandirs, how many times a day is the arti performed?",
+      "options": [
+        "Twice",
+        "Three times",
+        "Five times",
+        "Seven times"
+      ],
+      "answer": 2,
+      "explain": "Five times daily in shikharbaddha mandirs, but twice in hari mandirs.",
+      "status": "Needs reviewer check",
+      "id": "Q156"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 1,
+      "type": "text",
+      "q": "Shikharbaddha mandirs are built largely of which material?",
+      "options": [
+        "Stone",
+        "Steel",
+        "Cement",
+        "Wood"
+      ],
+      "answer": 0,
+      "explain": "They are built largely of stone with a shikhar (spire), unlike hari mandirs built with modern materials.",
+      "status": "Needs reviewer check",
+      "id": "Q157"
+    },
+    {
+      "use": "snake",
+      "category": "Mandirs",
+      "difficulty": 2,
+      "type": "text",
+      "q": "In which city is the BAPS Neasden mandir, inaugurated in 1995?",
+      "options": [
+        "Leicester",
+        "London",
+        "Birmingham",
+        "Leeds"
+      ],
+      "answer": 1,
+      "explain": "The Neasden mandir is in London.",
+      "status": "Needs reviewer check",
+      "id": "Q158"
+    }
+  ],
+  "wordrush": [
+    {
+      "word": "LIGHT",
+      "hint": "Diwali: the festival of ___",
+      "slot": "warm-up"
+    },
+    {
+      "word": "FAITH",
+      "hint": "Values",
+      "slot": "easy"
+    },
+    {
+      "word": "PEACE",
+      "hint": "Values",
+      "slot": "easy"
+    },
+    {
+      "word": "AARTI",
+      "hint": "Mandir",
+      "slot": "medium"
+    },
+    {
+      "word": "TRUTH",
+      "hint": "Values",
+      "slot": "medium"
+    },
+    {
+      "word": "SWAMI",
+      "hint": "Satsang",
+      "slot": "medium"
+    },
+    {
+      "word": "BLESS",
+      "hint": "Mandir (spare)",
+      "slot": "spare"
+    },
+    {
+      "word": "SERVE",
+      "hint": "Seva (spare)",
+      "slot": "spare"
+    },
+    {
+      "word": "UNITY",
+      "hint": "Values (spare)",
+      "slot": "spare"
+    },
+    {
+      "word": "GRACE",
+      "hint": "Values (spare)",
+      "slot": "spare"
+    }
+  ],
+  "sabhasays": [
+    {
+      "prompt": "Name something people carry to the mandir.",
+      "likely": [
+        "flowers",
+        "prasad",
+        "water bottle",
+        "phone",
+        "bag",
+        "shoes",
+        "mala"
+      ],
+      "slot": "warm-up"
+    },
+    {
+      "prompt": "Name a festival celebrated at the mandir.",
+      "likely": [
+        "diwali",
+        "janmashtami",
+        "holi",
+        "navratri",
+        "annakut",
+        "ram navami"
+      ],
+      "slot": ""
+    },
+    {
+      "prompt": "Name something you bring home from the mandir.",
+      "likely": [
+        "prasad",
+        "flowers",
+        "peace",
+        "books",
+        "blessings",
+        "sweets"
+      ],
+      "slot": ""
+    },
+    {
+      "prompt": "Name a quality of a good sevak.",
+      "likely": [
+        "humble",
+        "punctual",
+        "helpful",
+        "patient",
+        "smile",
+        "hardworking"
+      ],
+      "slot": ""
+    },
+    {
+      "prompt": "Name a sweet served as prasad.",
+      "likely": [
+        "ladoo",
+        "kheer",
+        "shiro",
+        "peda",
+        "halwa",
+        "barfi"
+      ],
+      "slot": ""
+    },
+    {
+      "prompt": "Name a New Year's resolution people make.",
+      "likely": [
+        "exercise",
+        "eat healthy",
+        "save money",
+        "learn something",
+        "read more",
+        "sleep early"
+      ],
+      "slot": ""
+    },
+    {
+      "prompt": "Name something you see in the sabha hall.",
+      "likely": [
+        "murti",
+        "flowers",
+        "carpet",
+        "mic",
+        "stage",
+        "lights"
+      ],
+      "slot": "spare"
+    },
+    {
+      "prompt": "Name a reason people are late to sabha.",
+      "likely": [
+        "traffic",
+        "kids",
+        "work",
+        "forgot",
+        "cooking",
+        "parking"
+      ],
+      "slot": "spare"
+    },
+    {
+      "prompt": "Name something you pack for a family road trip.",
+      "likely": [
+        "snacks",
+        "water",
+        "charger",
+        "blanket",
+        "map",
+        "clothes"
+      ],
+      "slot": "spare"
+    },
+    {
+      "prompt": "Name something found in every Indian kitchen.",
+      "likely": [
+        "chai",
+        "masala",
+        "rice",
+        "pressure cooker",
+        "turmeric",
+        "tawa"
+      ],
+      "slot": "spare"
+    }
+  ],
+  "prasang_photo": [
+    {
+      "slot": "P01",
+      "suggested_book": "Ghanshyam Charitra",
+      "media": "prasang_P01.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P02",
+      "suggested_book": "Nilkanth Charitra",
+      "media": "prasang_P02.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P03",
+      "suggested_book": "Sahajanand Charitra",
+      "media": "prasang_P03.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P04",
+      "suggested_book": "Yogiji Maharaj",
+      "media": "prasang_P04.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P05",
+      "suggested_book": "Shastriji Maharaj",
+      "media": "prasang_P05.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P06",
+      "suggested_book": "Pragji Bhakta",
+      "media": "prasang_P06.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P07",
+      "suggested_book": "Gunatitanand Swami",
+      "media": "prasang_P07.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P08",
+      "suggested_book": "Kishore Satsang Prarambha",
+      "media": "prasang_P08.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P09",
+      "suggested_book": "Kishore Satsang Pravesh",
+      "media": "prasang_P09.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P10",
+      "suggested_book": "Kishore Satsang Parichay",
+      "media": "prasang_P10.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P11",
+      "suggested_book": "Portrait of Inspiration (Pramukh Swami Maharaj)",
+      "media": "prasang_P11.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P12",
+      "suggested_book": "Satsang Reader 1",
+      "media": "prasang_P12.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P13",
+      "suggested_book": "Satsang Reader 2",
+      "media": "prasang_P13.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    },
+    {
+      "slot": "P14",
+      "suggested_book": "Satsang Reader 3",
+      "media": "prasang_P14.jpg",
+      "prasang_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs photo and title"
+    }
+  ],
+  "kirtan_audio": [
+    {
+      "slot": "A01",
+      "media": "kirtan_A01.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A02",
+      "media": "kirtan_A02.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A03",
+      "media": "kirtan_A03.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A04",
+      "media": "kirtan_A04.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A05",
+      "media": "kirtan_A05.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A06",
+      "media": "kirtan_A06.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A07",
+      "media": "kirtan_A07.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A08",
+      "media": "kirtan_A08.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A09",
+      "media": "kirtan_A09.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    },
+    {
+      "slot": "A10",
+      "media": "kirtan_A10.mp3",
+      "kirtan_title": null,
+      "options": "auto: 3 wrong titles drawn from other filled rows",
+      "status": "Needs clip and title"
+    }
+  ],
+  "kirtan_finish": [
+    {
+      "slot": "F01",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F02",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F03",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F04",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F05",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F06",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F07",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F08",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F09",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    },
+    {
+      "slot": "F10",
+      "line_shown": null,
+      "next_line": null,
+      "options": "auto: 3 wrong lines drawn from other filled rows",
+      "status": "Needs lines"
+    }
+  ],
+  "media_spec": {
+    "folder": "media/",
+    "images": "JPG or PNG, landscape, under 400 KB each, long side 1280 px",
+    "audio": "MP3, 10 to 15 seconds, under 300 KB each",
+    "note": "A slot with a missing file or empty text is skipped by the app, never shown."
+  }
+}

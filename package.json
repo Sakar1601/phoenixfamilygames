@@ -1,0 +1,32 @@
+{
+  "name": "phoenixfamilygames",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "node tests/sim.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sakar1601/phoenixfamilygames.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sakar1601/phoenixfamilygames/issues"
+  },
+  "homepage": "https://github.com/Sakar1601/phoenixfamilygames#readme",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource-variable/space-grotesk": "^6.0.2",
+    "@supabase/supabase-js": "^2.121.0",
+    "qrcode-generator": "^2.0.4",
+    "vite": "^6.4.6"
+  },
+  "private": true
+}
