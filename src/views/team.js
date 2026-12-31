@@ -7,7 +7,11 @@ export function mountTeam(root) {
   const net = new Net();
   const render = makeRenderer(root);
   let S = null, me = parseInt(localStorage.getItem('phx_team') ?? '', 10);
-  if (new URLSearchParams(location.search).get('tm')) me = parseInt(new URLSearchParams(location.search).get('tm'), 10);
+  const slug = (location.hash.split('?')[0].split('/')[2] || '').toLowerCase();
+  const si = TEAMS.findIndex((x) => x.name.toLowerCase() === slug);
+  const fixedTeam = si >= 0;
+  if (fixedTeam) me = si;
+  else if (new URLSearchParams(location.search).get('tm')) me = parseInt(new URLSearchParams(location.search).get('tm'), 10);
   if (!(me >= 0 && me < 6)) me = null;
   let picked = null, pickedQ = null, locked = {}, lastV = -1, epoch = null;
 
@@ -47,7 +51,7 @@ export function mountTeam(root) {
     const t = S.teams[me];
     const hd = `<div class="hd" ${cs(t)}><div><div class="tag" style="color:rgba(255,255,255,.75)">Team laptop</div><div class="t">${esc(t.name)}</div></div><div style="text-align:right"><div class="tag" style="color:rgba(255,255,255,.75)">Points</div><div class="s num">${t.score}</div></div></div>`;
     let body = '', key = S.phase;
-    if (S.phase === 'lobby') body = `<div class="msg rise"><h2>You are connected</h2><p>${t.n} of your team have joined on their phones. The host will start shortly.</p><p style="margin-top:22px"><button class="btn alt" onclick="__act('switch')">Wrong team? Change</button></p></div>`;
+    if (S.phase === 'lobby') body = `<div class="msg rise"><h2>You are connected</h2><p>${t.n} of your team have joined on their phones. The host will start shortly.</p>${fixedTeam ? '' : '<p style="margin-top:22px"><button class="btn alt" onclick="__act(\'switch\')">Wrong team? Change</button></p>'}</div>`;
     else if (S.phase === 'snake') { key = 'snake' + S.snake.step + S.snake.round; body = snake(t); }
     else if (S.phase === 'kbc') { key = 'kbc' + S.kbc.step + S.kbc.idx + S.kbc.qn; body = kbc(t); }
     else if (S.phase === 'bonus') body = `<div class="msg rise"><h2>Rapid fire is on phones</h2><p>Everyone in your team plays on their own phone. Your team's average counts. Keep this laptop open.</p></div>`;

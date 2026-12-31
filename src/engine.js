@@ -153,12 +153,28 @@ export class Engine {
       case 'revealNow': this.skipNow(true); break;
       case 'roll': if (p.snake) this.onRoll(p.snake.turn, true); break;
       case 'kick': delete this.H.players[arg]; this.recount(); break;
+      case 'swapQ': { const g = p.phase === 'snake' ? p.snake : null; if (g && g.step === 'question') this.snakeAsk(this.now()); break; }
     }
     this.touch();
   }
   skipNow() {
     const g = this.curGame();
     if (g) { g.until = this.now(); this.tick(); }
+  }
+  upcoming() {
+    const p = this.pub, byId = Object.fromEntries(this.bank.map((q) => [q.id, q]));
+    const nm = (i) => p.teams[i].name;
+    const out = {};
+    if (p.snake && p.phase === 'snake') {
+      const g = p.snake, order = this.H.order, nx = [];
+      for (let i = 1; i <= 4; i++) nx.push(nm(order[(this.H.turnIdx + i) % 6]));
+      out.snake = { roundsLeft: Math.max(0, g.total - g.round - (g.step === 'end' ? 0 : 1)), nextTeams: nx };
+    }
+    if (this.H.order.length && Object.keys(this.H.kq).length) {
+      const cur = p.kbc && p.phase === 'kbc' ? p.kbc.idx : -1;
+      out.kbc = this.H.order.map((t, i) => ({ team: nm(t), state: i < cur ? 'done' : i === cur ? 'now' : 'next', qs: (this.H.kq[t] || []).map((id) => { const q = byId[id]; return q ? { text: q.q, answer: q.options[q.answer], cat: q.category } : null; }).filter(Boolean) }));
+    }
+    return out;
   }
   curGame() { const p = this.pub; return p.phase === 'snake' ? p.snake : p.phase === 'kbc' ? p.kbc : p.phase === 'bonus' ? p.bonus : null; }
 

@@ -247,3 +247,7 @@ body.screen { font-size: min(1vw, 1.78vh); height: 100vh; overflow: hidden; back
 .gate { min-height: 100vh; display: grid; place-items: center; }
 .gate form { display: flex; flex-direction: column; gap: 12px; width: 300px; } .gate input { padding: 14px; font-size: 20px; border-radius: 14px; border: 1.5px solid var(--line); text-align: center; letter-spacing: .3em; }
 @media (max-width: 800px) { .host .grid2, .lap .row2 { grid-template-columns: 1fr; } }
+
+.host .log { max-height: 280px; overflow: auto; font-size: 13px; display: flex; flex-direction: column; gap: 4px; color: var(--mut); }
+.host .mini { padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; font-size: 12px; cursor: pointer; }
+.host details summary { cursor: pointer; font-weight: 600; padding: 2px 0; }
