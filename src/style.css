@@ -52,7 +52,7 @@ h1, h2, h3, .disp { font-family: var(--disp); letter-spacing: -.02em; }
 body.screen { font-size: min(1vw, 1.78vh); height: 100vh; overflow: hidden; background: var(--bg); }
 .scr { height: 100vh; display: grid; grid-template-rows: auto 1fr auto; padding: 1.6rem 2.4rem 1.4rem; gap: 1.2rem; }
 .scr.stage { background: radial-gradient(120% 90% at 50% 0%, #1b3a94 0%, var(--navy2) 30%, var(--navy) 80%); color: #fff; }
-.top { display: flex; align-items: center; justify-content: space-between; }
+.top { display: flex; align-items: center; justify-content: space-between; padding-right: 12rem; }
 .brand { display: flex; align-items: center; gap: .9rem; font-family: var(--disp); font-weight: 700; font-size: 1.5rem; letter-spacing: -.01em; }
 .brand b { width: 2.4rem; height: 2.4rem; border-radius: .8rem; background: var(--ink); color: var(--gold); display: grid; place-items: center; font-size: 1.3rem; }
 .stage .brand b { background: var(--gold); color: var(--navy); }
@@ -88,7 +88,9 @@ body.screen { font-size: min(1vw, 1.78vh); height: 100vh; overflow: hidden; back
 .rcard .lb { font-size: .95rem; color: var(--soft); display: flex; align-items: center; gap: .5rem; }
 
 /* snake */
-.snk { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.6rem; min-height: 0; }
+.snk { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.6rem; min-height: 0; height: 100%; }
+.snk > div:first-child { min-height: 0; }
+.snk .board { flex: 1; }
 .board { display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(5, 1fr); gap: .5rem; min-height: 0; }
 .tile { position: relative; border-radius: .9rem; background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; padding: .4rem .55rem; min-height: 0; transition: background .3s; }
 .tile .i { font-size: .8rem; font-weight: 700; color: var(--soft); font-family: var(--disp); }
