@@ -1,2 +1,3 @@
 import { defineConfig } from 'vite';
-export default defineConfig({ build: { target: 'es2020', chunkSizeWarningLimit: 900 } });
+import { relay } from './server/relay.js';
+export default defineConfig({ plugins: [relay()], build: { target: 'es2020', chunkSizeWarningLimit: 900 } });

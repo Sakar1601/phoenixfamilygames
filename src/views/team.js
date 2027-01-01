@@ -7,7 +7,7 @@ export function mountTeam(root) {
   const net = new Net();
   const render = makeRenderer(root);
   let S = null, me = parseInt(localStorage.getItem('phx_team') ?? '', 10);
-  const slug = (location.hash.split('?')[0].split('/')[2] || '').toLowerCase();
+  const slug = (location.hash.split('?')[0].split('/')[3] || '').toLowerCase();
   const si = TEAMS.findIndex((x) => x.name.toLowerCase() === slug);
   const fixedTeam = si >= 0;
   if (fixedTeam) me = si;

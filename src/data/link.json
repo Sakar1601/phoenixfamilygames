@@ -1,0 +1,329 @@
+{
+ "round": "Guess the Link",
+ "puzzles": [
+  {
+   "id": "link-1",
+   "difficulty": "moderate",
+   "question": "What do these four share?",
+   "clues": [
+    {
+     "image": "link-1-1.png",
+     "shows": "Tiger",
+     "meaning": "national animal"
+    },
+    {
+     "image": "link-1-2.png",
+     "shows": "Peacock",
+     "meaning": "national bird"
+    },
+    {
+     "image": "link-1-3.png",
+     "shows": "Lotus",
+     "meaning": "national flower"
+    },
+    {
+     "image": "link-1-4.png",
+     "shows": "Mango",
+     "meaning": "national fruit"
+    }
+   ],
+   "options": {
+    "A": "Symbols of Gujarat",
+    "B": "National symbols of India",
+    "C": "Animals and plants in the Ramayan",
+    "D": "Things on Indian coins"
+   },
+   "answer": "B",
+   "answerText": "National symbols of India",
+   "hostNote": ""
+  },
+  {
+   "id": "link-2",
+   "difficulty": "moderate",
+   "question": "Which great person do these point to?",
+   "clues": [
+    {
+     "image": "link-2-1.png",
+     "shows": "Glasses",
+     "meaning": "his round glasses"
+    },
+    {
+     "image": "link-2-2.png",
+     "shows": "Salt",
+     "meaning": "the Dandi salt march"
+    },
+    {
+     "image": "link-2-3.png",
+     "shows": "Thread",
+     "meaning": "spinning khadi on the charkha"
+    },
+    {
+     "image": "link-2-4.png",
+     "shows": "See-no-evil monkey",
+     "meaning": "his three wise monkeys"
+    }
+   ],
+   "options": {
+    "A": "Sardar Patel",
+    "B": "Swami Vivekananda",
+    "C": "Rabindranath Tagore",
+    "D": "Mahatma Gandhi"
+   },
+   "answer": "D",
+   "answerText": "Mahatma Gandhi",
+   "hostNote": ""
+  },
+  {
+   "id": "link-3",
+   "difficulty": "moderate",
+   "question": "What do these four share?",
+   "clues": [
+    {
+     "image": "link-3-1.png",
+     "shows": "Fish",
+     "meaning": "Matsya"
+    },
+    {
+     "image": "link-3-2.png",
+     "shows": "Tortoise",
+     "meaning": "Kurma"
+    },
+    {
+     "image": "link-3-3.png",
+     "shows": "Boar",
+     "meaning": "Varaha"
+    },
+    {
+     "image": "link-3-4.png",
+     "shows": "Lion",
+     "meaning": "Narsinh, half man and half lion"
+    }
+   ],
+   "options": {
+    "A": "Avatars of Vishnu",
+    "B": "Vahans of deities",
+    "C": "Animals in the Panchatantra",
+    "D": "Animals on the Ashoka pillar"
+   },
+   "answer": "A",
+   "answerText": "Avatars of Vishnu",
+   "hostNote": ""
+  },
+  {
+   "id": "link-4",
+   "difficulty": "moderate",
+   "question": "What do these four share?",
+   "clues": [
+    {
+     "image": "link-4-1.png",
+     "shows": "Mouse",
+     "meaning": "Ganesh"
+    },
+    {
+     "image": "link-4-2.png",
+     "shows": "Owl",
+     "meaning": "Lakshmi"
+    },
+    {
+     "image": "link-4-3.png",
+     "shows": "Bull",
+     "meaning": "Shiv (Nandi)"
+    },
+    {
+     "image": "link-4-4.png",
+     "shows": "Eagle",
+     "meaning": "Vishnu (Garud)"
+    }
+   ],
+   "options": {
+    "A": "Avatars of Vishnu",
+    "B": "National animals",
+    "C": "Vahans of deities",
+    "D": "Animals in Ram's army"
+   },
+   "answer": "C",
+   "answerText": "Vahans of deities",
+   "hostNote": ""
+  },
+  {
+   "id": "link-5",
+   "difficulty": "hard",
+   "question": "Say each name aloud. Which word is hidden in all four?",
+   "clues": [
+    {
+     "image": "link-5-1.png",
+     "shows": "Monkey",
+     "meaning": "mon-KEY"
+    },
+    {
+     "image": "link-5-2.png",
+     "shows": "Turkey",
+     "meaning": "tur-KEY"
+    },
+    {
+     "image": "link-5-3.png",
+     "shows": "Donkey",
+     "meaning": "don-KEY"
+    },
+    {
+     "image": "link-5-4.png",
+     "shows": "Keyboard",
+     "meaning": "KEY-board"
+    }
+   ],
+   "options": {
+    "A": "KEY",
+    "B": "DON",
+    "C": "BOARD",
+    "D": "TURN"
+   },
+   "answer": "A",
+   "answerText": "KEY",
+   "hostNote": ""
+  },
+  {
+   "id": "link-7",
+   "difficulty": "hard",
+   "question": "Which famous event do these point to?",
+   "clues": [
+    {
+     "image": "link-7-1.png",
+     "shows": "Ocean",
+     "meaning": "the ocean of milk"
+    },
+    {
+     "image": "link-7-2.png",
+     "shows": "Mountain",
+     "meaning": "Mount Mandar, the churning rod"
+    },
+    {
+     "image": "link-7-3.png",
+     "shows": "Snake",
+     "meaning": "Vasuki, the rope"
+    },
+    {
+     "image": "link-7-4.png",
+     "shows": "Tortoise",
+     "meaning": "Kurma, who held up the mountain"
+    }
+   ],
+   "options": {
+    "A": "Building the bridge to Lanka",
+    "B": "Krishna lifting Govardhan",
+    "C": "Samudra Manthan",
+    "D": "Ganga coming to Earth"
+   },
+   "answer": "C",
+   "answerText": "Samudra Manthan",
+   "hostNote": "The churning of the ocean by the devas and asuras."
+  },
+  {
+   "id": "link-8",
+   "difficulty": "hard",
+   "question": "What do these four share?",
+   "clues": [
+    {
+     "image": "link-8-1.png",
+     "shows": "Sun",
+     "meaning": "Sunday"
+    },
+    {
+     "image": "link-8-2.png",
+     "shows": "Moon",
+     "meaning": "Monday"
+    },
+    {
+     "image": "link-8-3.png",
+     "shows": "Saturn",
+     "meaning": "Saturday"
+    },
+    {
+     "image": "link-8-4.png",
+     "shows": "Thunder",
+     "meaning": "Thursday, from Thor, Norse god of thunder"
+    }
+   ],
+   "options": {
+    "A": "Planets",
+    "B": "Days of the week",
+    "C": "Signs of the zodiac",
+    "D": "Kinds of weather"
+   },
+   "answer": "B",
+   "answerText": "Days of the week",
+   "hostNote": ""
+  },
+  {
+   "id": "link-9",
+   "difficulty": "moderate",
+   "question": "Which great figure do these four point to?",
+   "clues": [
+    {
+     "image": "link-9-1.png",
+     "shows": "Sun",
+     "meaning": "he leapt at it, thinking it was a fruit"
+    },
+    {
+     "image": "link-9-2.png",
+     "shows": "Ocean",
+     "meaning": "he crossed it to reach Lanka"
+    },
+    {
+     "image": "link-9-3.png",
+     "shows": "Fire",
+     "meaning": "he set Lanka on fire with his tail"
+    },
+    {
+     "image": "link-9-4.png",
+     "shows": "Mountain",
+     "meaning": "he carried it to save Lakshman"
+    }
+   ],
+   "options": {
+    "A": "Bhim",
+    "B": "Garud",
+    "C": "Angad",
+    "D": "Hanumanji"
+   },
+   "answer": "D",
+   "answerText": "Hanumanji",
+   "hostNote": ""
+  },
+  {
+   "id": "link-10",
+   "difficulty": "hard",
+   "question": "What do these four share?",
+   "clues": [
+    {
+     "image": "link-10-1.png",
+     "shows": "Chess",
+     "meaning": "from the game chaturanga"
+    },
+    {
+     "image": "link-10-2.png",
+     "shows": "Zero",
+     "meaning": "as a number with its own rules"
+    },
+    {
+     "image": "link-10-3.png",
+     "shows": "Shampoo",
+     "meaning": "from the Hindi word champo"
+    },
+    {
+     "image": "link-10-4.png",
+     "shows": "Dice board game",
+     "meaning": "Ludo comes from pachisi"
+    }
+   ],
+   "options": {
+    "A": "They began in Greece",
+    "B": "They began in India",
+    "C": "They began in China",
+    "D": "They are used in school"
+   },
+   "answer": "B",
+   "answerText": "They began in India",
+   "hostNote": ""
+  }
+ ]
+}

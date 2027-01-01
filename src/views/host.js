@@ -89,7 +89,7 @@ export async function mountHost(root) {
     if (a === 'score') cmd('score', v);
     if (a === 'reset' && go('Reset EVERYTHING? Scores and players are lost.') && go('Really reset?')) { localStorage.removeItem(SAVE); cmd('reset'); }
     if (a === 'turns') turns = Math.max(3, Math.min(24, parseInt(v, 10) || 12));
-    if (a === 'screen') window.open('/#/screen', 'phx_screen', 'popup,width=1280,height=720');
+    if (a === 'screen') window.open('/#/classic/screen', 'phx_screen', 'popup,width=1280,height=720');
     if (a === 'dl') { const b = new Blob([JSON.stringify(engine.serialize(), null, 1)], { type: 'application/json' }); const l = document.createElement('a'); l.href = URL.createObjectURL(b); l.download = 'phx-state.json'; l.click(); }
   };
 
@@ -125,9 +125,9 @@ export async function mountHost(root) {
       <div class="grid2"><div class="card"><div class="tag">Coming up</div>${upHtml()}</div><div class="card"><div class="tag">Event log</div><div class="log">${log.map((l) => `<div>${esc(l)}</div>`).join('') || '<span class="soft">Nothing yet</span>'}</div></div></div>
       <div class="card"><div class="tag">Teams</div><table><tr><th>Team</th><th>Players</th><th>Laptop</th><th>Score</th><th>Snake</th><th>Hot seat</th><th>R1</th><th>R2</th><th>Adjust</th></tr>${p.teams.map((t) => `<tr><td><span class="dot" ${cs(t)}></span> <b>${esc(t.name)}</b></td><td>${t.n}</td><td><span class="dot ${t.on ? 'on' : ''}"></span> ${t.on ? 'online' : 'offline'}</td><td><b>${t.score}</b></td><td>${t.parts.snake}</td><td>${t.parts.kbc}</td><td>${t.parts.b1}</td><td>${t.parts.b2}</td><td class="ad">${[-50, -10, 10, 50].map((d) => `<button onclick="__h('score',{team:${t.id},delta:${d}})">${d > 0 ? '+' : ''}${d}</button>`).join(' ')}</td></tr>`).join('')}</table></div>
       <div class="card"><div class="tag">Links to open</div><table><tr><th>Device</th><th>URL</th><th></th></tr>
-        <tr><td><b>Projector</b></td><td>${esc(location.origin)}/#/screen</td><td><button class="mini" onclick="__h('copy','${esc(location.origin)}/#/screen')">Copy</button></td></tr>
-        ${p.teams.map((t) => { const u = location.origin + '/#/team/' + t.name.toLowerCase(); return `<tr><td><span class="dot" ${cs(t)}></span> <b>${esc(t.name)} laptop</b></td><td>${esc(u)}</td><td><button class="mini" onclick="__h('copy','${esc(u)}')">Copy</button></td></tr>`; }).join('')}
-        <tr><td><b>Phones (QR)</b></td><td>${esc(location.origin)}/</td><td><button class="mini" onclick="__h('copy','${esc(location.origin)}/')">Copy</button></td></tr></table></div>
+        <tr><td><b>Projector</b></td><td>${esc(location.origin)}/#/classic/screen</td><td><button class="mini" onclick="__h('copy','${esc(location.origin)}/#/classic/screen')">Copy</button></td></tr>
+        ${p.teams.map((t) => { const u = location.origin + '/#/classic/team/' + t.name.toLowerCase(); return `<tr><td><span class="dot" ${cs(t)}></span> <b>${esc(t.name)} laptop</b></td><td>${esc(u)}</td><td><button class="mini" onclick="__h('copy','${esc(u)}')">Copy</button></td></tr>`; }).join('')}
+        <tr><td><b>Phones (QR)</b></td><td>${esc(location.origin)}/#/classic/play</td><td><button class="mini" onclick="__h('copy','${esc(location.origin)}/#/classic/play')">Copy</button></td></tr></table></div>
       <div class="grid2"><div class="card"><div class="tag">Danger zone</div><div class="btns"><button class="btn alt" style="color:var(--bad)" onclick="__h('reset')">Reset everything</button></div><div class="soft" style="font-size:13px">Keep only one host window open. Refreshing it is safe: the game resumes where it was.</div></div></div>
     </div>`;
     render('host', html);

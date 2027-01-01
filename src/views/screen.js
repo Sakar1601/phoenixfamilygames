@@ -9,7 +9,7 @@ export function mountScreen(root) {
   const render = makeRenderer(root);
   let S = null, C = {}, prev = null, soundOn = false;
   let lastSeenV = -1, epoch = null;
-  const joinUrl = location.origin + '/';
+  const joinUrl = location.origin + '/#/classic/play';
 
   net.on('state', (s) => {
     if (s.ping) { if (S && s.v !== S.v) net.send({ t: 'hello' }); return; }
@@ -83,7 +83,7 @@ export function mountScreen(root) {
     const tot = S.teams.reduce((a, t) => a + t.n, 0);
     return `<div class="lobby">
       <div class="hero rise"><h1>Year End<br><span>Bash</span></h1><p>Six teams. Three games. One evening in the presence of Santos.</p>
-        <div class="card joinbox rise">${qrSvg(joinUrl, 8)}<div><div class="tag">Join on your phone</div><div class="u">${esc(joinUrl.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</div><div class="s">Scan the code, enter your name and pick your team.</div><div class="chip" style="margin-top:.8rem">${tot} joined</div></div></div></div>
+        <div class="card joinbox rise">${qrSvg(joinUrl, 8)}<div><div class="tag">Join on your phone</div><div class="u">${esc(joinUrl.replace(/^https?:\/\//, ''))}</div><div class="s">Scan the code, enter your name and pick your team.</div><div class="chip" style="margin-top:.8rem">${tot} joined</div></div></div></div>
       <div class="rooster">${S.teams.map((t) => `<div class="card rcard rise" ${cs(t)}><div class="nm">${esc(t.name)}</div><div class="ct num">${t.n}</div><div class="lb"><span class="dot ${t.on ? 'on' : ''}"></span>${t.on ? 'Laptop ready' : 'Laptop not connected'}</div></div>`).join('')}</div></div>`;
   }
 

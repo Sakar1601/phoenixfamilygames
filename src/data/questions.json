@@ -512,7 +512,7 @@
         "Andhra Pradesh"
       ],
       "answer": 1,
-      "explain": "Gujarat has the longest coastline of any Indian state, at about 1,600 km.",
+      "explain": "Gujarat has the longest coastline of any Indian state.",
       "id": "Q032",
       "status": "Standard fact, spot-check"
     },
@@ -551,38 +551,6 @@
     {
       "use": "snake",
       "category": "General knowledge",
-      "difficulty": 3,
-      "q": "Which river is known as the 'Sorrow of Bihar' because of its floods?",
-      "options": [
-        "Gandak",
-        "Kosi",
-        "Son",
-        "Ghaghara"
-      ],
-      "answer": 1,
-      "explain": "The Kosi is called the Sorrow of Bihar.",
-      "id": "Q035",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "General knowledge",
-      "difficulty": 3,
-      "q": "Which is the largest lake in the world by surface area?",
-      "options": [
-        "Lake Superior",
-        "Lake Victoria",
-        "Caspian Sea",
-        "Lake Baikal"
-      ],
-      "answer": 2,
-      "explain": "The Caspian Sea is the largest enclosed body of water, and is counted as a lake.",
-      "id": "Q036",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "General knowledge",
       "difficulty": 2,
       "q": "Who was the first Indian to win a Nobel Prize?",
       "options": [
@@ -594,54 +562,6 @@
       "answer": 0,
       "explain": "Tagore won the Nobel Prize in Literature in 1913.",
       "id": "Q037",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "General knowledge",
-      "difficulty": 2,
-      "q": "Who discovered penicillin?",
-      "options": [
-        "Louis Pasteur",
-        "Alexander Fleming",
-        "Robert Koch",
-        "Joseph Lister"
-      ],
-      "answer": 1,
-      "explain": "Alexander Fleming discovered penicillin in 1928.",
-      "id": "Q038",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "General knowledge",
-      "difficulty": 3,
-      "q": "Which is the longest river in Asia?",
-      "options": [
-        "Yangtze",
-        "Yellow River",
-        "Mekong",
-        "Ganga"
-      ],
-      "answer": 0,
-      "explain": "The Yangtze in China is the longest river in Asia.",
-      "id": "Q039",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "General knowledge",
-      "difficulty": 2,
-      "q": "In which year did India become a republic?",
-      "options": [
-        "1947",
-        "1948",
-        "1950",
-        "1952"
-      ],
-      "answer": 2,
-      "explain": "The Constitution came into effect on 26 January 1950.",
-      "id": "Q040",
       "status": "Standard fact, spot-check"
     },
     {
@@ -674,22 +594,6 @@
       "answer": 1,
       "explain": "Kapil Dev led India to victory at Lord's in 1983.",
       "id": "Q042",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "General knowledge",
-      "difficulty": 3,
-      "q": "In which year did Gandhiji lead the Dandi March?",
-      "options": [
-        "1919",
-        "1930",
-        "1942",
-        "1947"
-      ],
-      "answer": 1,
-      "explain": "The Dandi March, or Salt March, took place in 1930.",
-      "id": "Q043",
       "status": "Standard fact, spot-check"
     },
     {
@@ -968,22 +872,6 @@
       "use": "snake",
       "category": "Scriptures & culture",
       "difficulty": 2,
-      "q": "Which of the 12 Jyotirlingas is located at Prabhas Patan in Gujarat?",
-      "options": [
-        "Somnath",
-        "Mahakaleshwar",
-        "Omkareshwar",
-        "Kedarnath"
-      ],
-      "answer": 0,
-      "explain": "Somnath is in Prabhas Patan, Gujarat.",
-      "id": "Q061",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "Scriptures & culture",
-      "difficulty": 2,
       "q": "In which present-day Indian state is Kurukshetra?",
       "options": [
         "Haryana",
@@ -1128,7 +1016,7 @@
       "use": "snake",
       "category": "Satsang",
       "difficulty": 3,
-      "q": "At what age was Pramukh Swami Maharaj appointed president of BAPS by Yogiji Maharaj in 1950?",
+      "q": "At what age was Pramukh Swami Maharaj appointed president of BAPS by Shastriji Maharaj in 1950?",
       "options": [
         "22",
         "28",
@@ -1575,22 +1463,6 @@
     {
       "use": "snake",
       "category": "Satsang",
-      "difficulty": 2,
-      "q": "In BAPS, what does the 'A' stand for?",
-      "options": [
-        "Akshar",
-        "Anand",
-        "Atma",
-        "Avatar"
-      ],
-      "answer": 0,
-      "explain": "BAPS stands for Bochasanwasi Akshar Purushottam Swaminarayan Sanstha.",
-      "id": "Q099",
-      "status": "Needs reviewer check"
-    },
-    {
-      "use": "snake",
-      "category": "Satsang",
       "difficulty": 4,
       "q": "Which of these was NOT one of the four sadhus who compiled the Vachanamrut?",
       "options": [
@@ -1602,22 +1474,6 @@
       "answer": 3,
       "explain": "The four compilers were Muktanand, Gopalanand, Nityanand and Shukanand Swami.",
       "id": "Q100",
-      "status": "Needs reviewer check"
-    },
-    {
-      "use": "snake",
-      "category": "Satsang",
-      "difficulty": 3,
-      "q": "Bhagwan Swaminarayan established two seats of leadership (gadis), one at Ahmedabad and one at which other place?",
-      "options": [
-        "Vadtal",
-        "Gadhada",
-        "Junagadh",
-        "Bhuj"
-      ],
-      "answer": 0,
-      "explain": "The two gadis are at Ahmedabad and Vadtal.",
-      "id": "Q101",
       "status": "Needs reviewer check"
     },
     {
@@ -2085,22 +1941,6 @@
       "status": "Needs reviewer check"
     },
     {
-      "use": "kbc:L4",
-      "category": "Satsang",
-      "difficulty": 4,
-      "q": "Who composed the aarti 'Jai Sadguru Swami'?",
-      "options": [
-        "Muktanand Swami",
-        "Brahmanand Swami",
-        "Premanand Swami",
-        "Nishkulanand Swami"
-      ],
-      "answer": 0,
-      "explain": "The aarti was composed by Muktanand Swami.",
-      "id": "Q131",
-      "status": "Needs reviewer check"
-    },
-    {
       "use": "kbc:L5",
       "category": "General knowledge",
       "difficulty": 5,
@@ -2466,23 +2306,6 @@
     {
       "use": "snake",
       "category": "Mandirs",
-      "difficulty": 3,
-      "type": "text",
-      "q": "Which mandir, built by Shastriji Maharaj in 1934, stands around the Akshar Deri?",
-      "options": [
-        "Gondal",
-        "Gadhada",
-        "Atladra",
-        "Sarangpur"
-      ],
-      "answer": 0,
-      "explain": "Gondal, 1934.",
-      "status": "Needs reviewer check",
-      "id": "Q152"
-    },
-    {
-      "use": "snake",
-      "category": "Mandirs",
       "difficulty": 4,
       "type": "text",
       "q": "Which mandir was Shastriji Maharaj's last, consecrated in 1951?",
@@ -2547,23 +2370,6 @@
       "explain": "Five times daily in shikharbaddha mandirs, but twice in hari mandirs.",
       "status": "Needs reviewer check",
       "id": "Q156"
-    },
-    {
-      "use": "snake",
-      "category": "Mandirs",
-      "difficulty": 1,
-      "type": "text",
-      "q": "Shikharbaddha mandirs are built largely of which material?",
-      "options": [
-        "Stone",
-        "Steel",
-        "Cement",
-        "Wood"
-      ],
-      "answer": 0,
-      "explain": "They are built largely of stone with a shikhar (spire), unlike hari mandirs built with modern materials.",
-      "status": "Needs reviewer check",
-      "id": "Q157"
     },
     {
       "use": "snake",

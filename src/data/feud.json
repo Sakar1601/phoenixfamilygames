@@ -1,0 +1,379 @@
+{
+ "surveyed": false,
+ "questions": [
+  {
+   "id": "feud-1",
+   "q": "Name something people forget to bring to mandir.",
+   "answers": [
+    {
+     "text": "Phone or glasses",
+     "also": [
+      "phone",
+      "cell phone",
+      "mobile",
+      "glasses",
+      "chasma",
+      "specs"
+     ]
+    },
+    {
+     "text": "Mala",
+     "also": [
+      "mala beads",
+      "rosary"
+     ]
+    },
+    {
+     "text": "Wallet or donation money",
+     "also": [
+      "wallet",
+      "money",
+      "dollars",
+      "donation",
+      "purse"
+     ]
+    },
+    {
+     "text": "Prasad or thal",
+     "also": [
+      "prasad",
+      "thal",
+      "food",
+      "sweets"
+     ]
+    },
+    {
+     "text": "Socks or shawl",
+     "also": [
+      "socks",
+      "shawl",
+      "jacket",
+      "sweater"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feud-2",
+   "q": "Name something you find at every Indian family function.",
+   "answers": [
+    {
+     "text": "Food",
+     "also": [
+      "dinner",
+      "khana",
+      "meal",
+      "jaman"
+     ]
+    },
+    {
+     "text": "Relatives asking questions",
+     "also": [
+      "relatives",
+      "aunties",
+      "uncles",
+      "family"
+     ]
+    },
+    {
+     "text": "Sweets",
+     "also": [
+      "mithai",
+      "sweet",
+      "ladoo"
+     ]
+    },
+    {
+     "text": "Someone taking photos",
+     "also": [
+      "photos",
+      "camera",
+      "selfie",
+      "pictures"
+     ]
+    },
+    {
+     "text": "Chai",
+     "also": [
+      "tea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feud-3",
+   "q": "Name something a mom says before the family leaves the house.",
+   "answers": [
+    {
+     "text": "Did you lock the door?",
+     "also": [
+      "lock",
+      "door",
+      "keys"
+     ]
+    },
+    {
+     "text": "Hurry up, we are late",
+     "also": [
+      "hurry up",
+      "late",
+      "jaldi",
+      "chalo"
+     ]
+    },
+    {
+     "text": "Did you eat?",
+     "also": [
+      "eat",
+      "food",
+      "jamyu"
+     ]
+    },
+    {
+     "text": "Take a jacket",
+     "also": [
+      "jacket",
+      "sweater",
+      "cold"
+     ]
+    },
+    {
+     "text": "Go to the bathroom first",
+     "also": [
+      "bathroom",
+      "washroom",
+      "toilet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feud-4",
+   "q": "Name a food that gets finished first at a mandir dinner.",
+   "answers": [
+    {
+     "text": "Sweets",
+     "also": [
+      "sweet",
+      "mithai",
+      "ladoo",
+      "jalebi",
+      "gulab jamun",
+      "shiro"
+     ]
+    },
+    {
+     "text": "Farsan",
+     "also": [
+      "dhokla",
+      "bhajiya",
+      "pakora",
+      "fafda",
+      "samosa"
+     ]
+    },
+    {
+     "text": "Puri",
+     "also": [
+      "poori",
+      "roti"
+     ]
+    },
+    {
+     "text": "Paneer sabji",
+     "also": [
+      "paneer",
+      "sabji",
+      "shaak"
+     ]
+    },
+    {
+     "text": "Dal bhat",
+     "also": [
+      "dal",
+      "rice",
+      "kadhi",
+      "khichdi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feud-5",
+   "q": "Name a reason someone is late for sabha.",
+   "answers": [
+    {
+     "text": "Work",
+     "also": [
+      "office",
+      "job"
+     ]
+    },
+    {
+     "text": "Traffic",
+     "also": [
+      "signal",
+      "freeway"
+     ]
+    },
+    {
+     "text": "Getting the kids ready",
+     "also": [
+      "kids",
+      "children"
+     ]
+    },
+    {
+     "text": "Cooking or eating at home",
+     "also": [
+      "cooking",
+      "dinner",
+      "eating"
+     ]
+    },
+    {
+     "text": "Slept in or forgot",
+     "also": [
+      "sleep",
+      "sleeping",
+      "forgot",
+      "nap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feud-6",
+   "q": "Name something people lose in the shoe room.",
+   "answers": [
+    {
+     "text": "Their own shoes",
+     "also": [
+      "shoes",
+      "chappals",
+      "sandals",
+      "footwear"
+     ]
+    },
+    {
+     "text": "One sock",
+     "also": [
+      "sock",
+      "socks"
+     ]
+    },
+    {
+     "text": "Car keys",
+     "also": [
+      "keys",
+      "car key"
+     ]
+    },
+    {
+     "text": "Their kids",
+     "also": [
+      "kids",
+      "children",
+      "child"
+     ]
+    },
+    {
+     "text": "Their bag",
+     "also": [
+      "bag",
+      "purse",
+      "backpack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feud-7",
+   "q": "Name something you do during the Arizona summer.",
+   "answers": [
+    {
+     "text": "Stay indoors with the AC",
+     "also": [
+      "ac",
+      "stay inside",
+      "indoors"
+     ]
+    },
+    {
+     "text": "Swim",
+     "also": [
+      "swimming",
+      "pool"
+     ]
+    },
+    {
+     "text": "Drink lots of water",
+     "also": [
+      "water",
+      "drink"
+     ]
+    },
+    {
+     "text": "Travel somewhere cooler",
+     "also": [
+      "vacation",
+      "travel",
+      "flagstaff",
+      "sedona",
+      "trip"
+     ]
+    },
+    {
+     "text": "Eat ice cream",
+     "also": [
+      "ice cream",
+      "gola",
+      "popsicle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feud-8",
+   "q": "Name something you see at a Diwali celebration.",
+   "answers": [
+    {
+     "text": "Diyas",
+     "also": [
+      "diya",
+      "lamps",
+      "candles",
+      "lights"
+     ]
+    },
+    {
+     "text": "Fireworks",
+     "also": [
+      "firecrackers",
+      "sparklers",
+      "fatakda"
+     ]
+    },
+    {
+     "text": "Sweets",
+     "also": [
+      "mithai",
+      "sweet",
+      "farsan"
+     ]
+    },
+    {
+     "text": "Rangoli",
+     "also": []
+    },
+    {
+     "text": "Annakut",
+     "also": [
+      "new clothes",
+      "clothes"
+     ]
+    }
+   ]
+  }
+ ]
+}

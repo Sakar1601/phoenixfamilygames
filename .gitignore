@@ -2,3 +2,9 @@ node_modules
 dist
 .env.local
 .vercel
+
+# game night media: not ours to publish
+public/media/*
+!public/media/.gitkeep
+!public/media/link/
+!public/media/link/**

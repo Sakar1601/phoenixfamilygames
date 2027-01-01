@@ -1,0 +1,324 @@
+{
+ "meta": {
+  "game": "The Big Guess",
+  "note": "answer is the index of the right option. The app shuffles options. A question whose media file is missing is skipped. Media is in public/media (kept out of git): mandir photos from Wikimedia Commons, kirtan clips from download.baps.org, prasang pictures from Satsang Vihar 1. Questions need a reviewer before the event."
+ },
+ "kirtan": [
+  {
+   "id": "K2",
+   "prompt": "Which kirtan starts like this?",
+   "media": "kirtan_2.m4a",
+   "media_status": "Added",
+   "options": [
+    "Aankhthi Yogi Bapane",
+    "Phoolni Bandhi Re Ponchi",
+    "Nirvikalp Uttam Ati",
+    "Vandu Sahajanand Rasrup"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "K3",
+   "prompt": "Which kirtan starts like this?",
+   "media": "kirtan_3.m4a",
+   "media_status": "Added",
+   "options": [
+    "Phoolni Bandhi Re Ponchi",
+    "Aankhthi Yogi Bapane",
+    "Aaj Mare Orde Re",
+    "Lagani Lagi Mune"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "K4",
+   "prompt": "Which kirtan starts like this?",
+   "media": "kirtan_4.m4a",
+   "media_status": "Added",
+   "options": [
+    "Lagani Lagi Mune",
+    "Shriji Maharaj Magu Sharan Tamaru",
+    "Jamo Thal Jivan",
+    "Aankhthi Yogi Bapane"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "K5",
+   "prompt": "Which kirtan starts like this?",
+   "media": "kirtan_5.m4a",
+   "media_status": "Added",
+   "options": [
+    "Shriji Maharaj Magu Sharan Tamaru",
+    "Lagani Lagi Mune",
+    "Nirvikalp Uttam Ati",
+    "Jay Sadguru Swami (aarti)"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  }
+ ],
+ "mandir": [
+  {
+   "id": "M1",
+   "prompt": "Which mandir is this?",
+   "media": "mandir_delhi.jpg",
+   "explain": "Inaugurated in 2005.",
+   "media_status": "Added",
+   "options": [
+    "Akshardham, New Delhi",
+    "Akshardham, Gandhinagar",
+    "Akshardham, Robbinsville",
+    "BAPS Mandir, Atlanta"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "M2",
+   "prompt": "Which mandir is this?",
+   "media": "mandir_london.jpg",
+   "explain": "The Neasden mandir, inaugurated in 1995.",
+   "media_status": "Added",
+   "options": [
+    "BAPS Mandir, Toronto",
+    "BAPS Mandir, London",
+    "BAPS Mandir, Houston",
+    "BAPS Mandir, Chicago"
+   ],
+   "answer": 1,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "M3",
+   "prompt": "Which mandir is this?",
+   "media": "mandir_abu_dhabi.jpg",
+   "explain": "Inaugurated in 2024.",
+   "media_status": "Added",
+   "options": [
+    "BAPS Mandir, Atlanta",
+    "Akshardham, Robbinsville",
+    "BAPS Hindu Mandir, Abu Dhabi",
+    "BAPS Mandir, Los Angeles"
+   ],
+   "answer": 2,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "M4",
+   "prompt": "Which mandir is this?",
+   "media": "mandir_robbinsville.jpg",
+   "explain": "Inaugurated in New Jersey in 2023.",
+   "media_status": "Added",
+   "options": [
+    "Akshardham, New Delhi",
+    "BAPS Mandir, Toronto",
+    "Akshardham, Gandhinagar",
+    "Akshardham, Robbinsville"
+   ],
+   "answer": 3,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "M5",
+   "prompt": "Which mandir is this?",
+   "media": "mandir_gandhinagar.jpg",
+   "explain": "Inaugurated in 1992.",
+   "media_status": "Added",
+   "options": [
+    "Akshardham, Gandhinagar",
+    "BAPS Mandir, Sarangpur",
+    "BAPS Mandir, Gondal",
+    "BAPS Mandir, Bochasan"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  }
+ ],
+ "prasang": [
+  {
+   "id": "P1",
+   "prompt": "Which prasang is this?",
+   "media": "prasang_1.jpg",
+   "explain": "At Meen Lake in Chhapaiya, Ghanshyam brought the fish back to life.",
+   "media_status": "Added",
+   "options": [
+    "Ghanshyam saves the fish",
+    "Ghanshyam chooses the scripture",
+    "Ghanshyam milks the cow",
+    "Nilkanth at the Loj step-well"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "P2",
+   "prompt": "Which prasang is this?",
+   "media": "prasang_2.jpg",
+   "explain": "At an ashram near Shripur the lion lay down quietly beside him.",
+   "media_status": "Added",
+   "options": [
+    "Nilkanth tames a lion",
+    "Nilkanth crosses the jungle",
+    "Nilkanth at Pulhashram",
+    "Ghanshyam saves the fish"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "P3",
+   "prompt": "Which prasang is this?",
+   "media": "prasang_3.jpg",
+   "explain": "In Agatrai, Parvatbhai saw the avatars and then Shriji Maharaj as supreme.",
+   "media_status": "Added",
+   "options": [
+    "Parvatbhai sees the avatars while ploughing",
+    "Dada Khachar welcomes Maharaj",
+    "Maharaj helps a farmer with his cart",
+    "Sagaram vows to keep the niyams"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "P4",
+   "prompt": "Which prasang is this?",
+   "media": "prasang_4.jpg",
+   "explain": "After trying to steal the mare, Joban Pagi became a devotee.",
+   "media_status": "Added",
+   "options": [
+    "Joban Pagi surrenders to Shriji Maharaj",
+    "Jiva Khachar serves Maharaj food",
+    "Dada Khachar’s wedding",
+    "Laldas Subo accepts satsang"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "P5",
+   "prompt": "Which prasang is this?",
+   "media": "prasang_5.jpg",
+   "explain": "At Ratanpur in the 1987 drought, Swami arranged fodder and cattle camps.",
+   "media_status": "Added",
+   "options": [
+    "Pramukh Swami Maharaj and the hungry calves",
+    "Yogiji Maharaj blesses the youths",
+    "Pramukh Swami Maharaj visits a farm fair",
+    "Shastriji Maharaj builds Bochasan"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  }
+ ],
+ "country": [
+  {
+   "id": "C1",
+   "prompt": "Which country is this?",
+   "emoji": "🍁🏒🥞",
+   "options": [
+    "Canada",
+    "Sweden",
+    "Russia",
+    "Norway"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "C2",
+   "prompt": "Which country is this?",
+   "emoji": "🗻🍣🌸",
+   "options": [
+    "China",
+    "Japan",
+    "South Korea",
+    "Thailand"
+   ],
+   "answer": 1,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "C3",
+   "prompt": "Which country is this?",
+   "emoji": "🐫🔺🏜️",
+   "options": [
+    "Saudi Arabia",
+    "Morocco",
+    "Egypt",
+    "Jordan"
+   ],
+   "answer": 2,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "C4",
+   "prompt": "Which country is this?",
+   "emoji": "🦘🐨🏄",
+   "options": [
+    "New Zealand",
+    "South Africa",
+    "Brazil",
+    "Australia"
+   ],
+   "answer": 3,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "C5",
+   "prompt": "Which country is this?",
+   "emoji": "🗼🥐🧀",
+   "options": [
+    "France",
+    "Belgium",
+    "Italy",
+    "Switzerland"
+   ],
+   "answer": 0,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "C6",
+   "prompt": "Which country is this?",
+   "emoji": "🌷🚲🧀",
+   "options": [
+    "Denmark",
+    "Netherlands",
+    "Germany",
+    "Austria"
+   ],
+   "answer": 1,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "C7",
+   "prompt": "Which country is this?",
+   "emoji": "🏔️🍫⌚",
+   "options": [
+    "Austria",
+    "Belgium",
+    "Switzerland",
+    "Norway"
+   ],
+   "answer": 2,
+   "status": "Needs reviewer check"
+  },
+  {
+   "id": "C8",
+   "prompt": "Which country is this?",
+   "emoji": "🌮🌵🎺",
+   "options": [
+    "Spain",
+    "Peru",
+    "Argentina",
+    "Mexico"
+   ],
+   "answer": 3,
+   "status": "Needs reviewer check"
+  }
+ ]
+}

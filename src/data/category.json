@@ -1,0 +1,355 @@
+{
+ "round": "Guess the Category",
+ "puzzles": [
+  {
+   "id": "category-1",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Patra",
+     "points": 500
+    },
+    {
+     "text": "Handvo",
+     "points": 400
+    },
+    {
+     "text": "Fafda",
+     "points": 300
+    },
+    {
+     "text": "Khandvi",
+     "points": 200
+    },
+    {
+     "text": "Dhokla",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Gujarati sweets",
+    "B": "South Indian breakfast foods",
+    "C": "Gujarati farsan",
+    "D": "Names of villages in Gujarat"
+   },
+   "answer": "C",
+   "answerText": "Gujarati farsan",
+   "hostNote": "Accept: Gujarati snacks."
+  },
+  {
+   "id": "category-2",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Stambh",
+     "points": 500
+    },
+    {
+     "text": "Mandap",
+     "points": 400
+    },
+    {
+     "text": "Dhvaja",
+     "points": 300
+    },
+    {
+     "text": "Shikhar",
+     "points": 200
+    },
+    {
+     "text": "Garbhagruh",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Parts of a mandir",
+    "B": "Parts of a palace",
+    "C": "Items used in aarti",
+    "D": "Hindu festivals"
+   },
+   "answer": "A",
+   "answerText": "Parts of a mandir",
+   "hostNote": "Pillar, pavilion, flag, spire and inner shrine."
+  },
+  {
+   "id": "category-3",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Trimbakeshwar",
+     "points": 500
+    },
+    {
+     "text": "Bhimashankar",
+     "points": 400
+    },
+    {
+     "text": "Omkareshwar",
+     "points": 300
+    },
+    {
+     "text": "Mahakaleshwar",
+     "points": 200
+    },
+    {
+     "text": "Somnath",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Cities on the Ganga",
+    "B": "Shakti Peeths",
+    "C": "Names of Vishnu",
+    "D": "Jyotirlings"
+   },
+   "answer": "D",
+   "answerText": "Jyotirlings",
+   "hostNote": "There are 12. Accept: Shiv temples only if the team adds Jyotirling."
+  },
+  {
+   "id": "category-4",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Sarod",
+     "points": 500
+    },
+    {
+     "text": "Pakhawaj",
+     "points": 400
+    },
+    {
+     "text": "Shehnai",
+     "points": 300
+    },
+    {
+     "text": "Sitar",
+     "points": 200
+    },
+    {
+     "text": "Tabla",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Classical ragas",
+    "B": "Indian musical instruments",
+    "C": "Folk dances of India",
+    "D": "Types of turban"
+   },
+   "answer": "B",
+   "answerText": "Indian musical instruments",
+   "hostNote": "Accept: instruments."
+  },
+  {
+   "id": "category-5",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Real",
+     "points": 500
+    },
+    {
+     "text": "Rand",
+     "points": 400
+    },
+    {
+     "text": "Won",
+     "points": 300
+    },
+    {
+     "text": "Krone",
+     "points": 200
+    },
+    {
+     "text": "Yen",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Currencies of the world",
+    "B": "Units of weight",
+    "C": "Short English words",
+    "D": "Surnames in Asia"
+   },
+   "answer": "A",
+   "answerText": "Currencies of the world",
+   "hostNote": "Brazil, South Africa, South Korea, Denmark and Norway, Japan."
+  },
+  {
+   "id": "category-6",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Page",
+     "points": 500
+    },
+    {
+     "text": "Globe",
+     "points": 400
+    },
+    {
+     "text": "Surprise",
+     "points": 300
+    },
+    {
+     "text": "Mesa",
+     "points": 200
+    },
+    {
+     "text": "Flagstaff",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Things in a library",
+    "B": "Items at a birthday party",
+    "C": "Cities and towns in Arizona",
+    "D": "Names of newspapers"
+   },
+   "answer": "C",
+   "answerText": "Cities and towns in Arizona",
+   "hostNote": "Accept: places in Arizona."
+  },
+  {
+   "id": "category-7",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Gear",
+     "points": 500
+    },
+    {
+     "text": "Zipper",
+     "points": 400
+    },
+    {
+     "text": "Comb",
+     "points": 300
+    },
+    {
+     "text": "Saw",
+     "points": 200
+    },
+    {
+     "text": "Tiger",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Things made of metal",
+    "B": "Things that have teeth",
+    "C": "Things in a barber shop",
+    "D": "Things that make noise"
+   },
+   "answer": "B",
+   "answerText": "Things that have teeth",
+   "hostNote": "Accept: things with teeth."
+  },
+  {
+   "id": "category-8",
+   "difficulty": "moderate",
+   "clues": [
+    {
+     "text": "Homi Bhabha",
+     "points": 500
+    },
+    {
+     "text": "Bhaskara",
+     "points": 400
+    },
+    {
+     "text": "C. V. Raman",
+     "points": 300
+    },
+    {
+     "text": "Ramanujan",
+     "points": 200
+    },
+    {
+     "text": "Aryabhata",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Prime Ministers of India",
+    "B": "Indian freedom fighters",
+    "C": "Indian classical singers",
+    "D": "Indian scientists and mathematicians"
+   },
+   "answer": "D",
+   "answerText": "Indian scientists and mathematicians",
+   "hostNote": "Accept: scientists or mathematicians from India."
+  },
+  {
+   "id": "category-9",
+   "difficulty": "hard",
+   "clues": [
+    {
+     "text": "Devanand Swami",
+     "points": 500
+    },
+    {
+     "text": "Nishkulanand Swami",
+     "points": 400
+    },
+    {
+     "text": "Brahmanand Swami",
+     "points": 300
+    },
+    {
+     "text": "Premanand Swami",
+     "points": 200
+    },
+    {
+     "text": "Muktanand Swami",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Gurus of the BAPS parampara",
+    "B": "Poet paramhansas of Bhagwan Swaminarayan",
+    "C": "Authors of the four Vedas",
+    "D": "Saints of Maharashtra"
+   },
+   "answer": "B",
+   "answerText": "Poet paramhansas of Bhagwan Swaminarayan",
+   "hostNote": "Accept: poets, or paramhansas who wrote kirtans. They are among the eight called Ashta Kavi."
+  },
+  {
+   "id": "category-10",
+   "difficulty": "hard",
+   "clues": [
+    {
+     "text": "Record",
+     "points": 500
+    },
+    {
+     "text": "Silence",
+     "points": 400
+    },
+    {
+     "text": "Fast",
+     "points": 300
+    },
+    {
+     "text": "Habit",
+     "points": 200
+    },
+    {
+     "text": "Promise",
+     "points": 100
+    }
+   ],
+   "options": {
+    "A": "Things you can break without touching",
+    "B": "Things made of glass",
+    "C": "Things you win in sports",
+    "D": "Things you do every morning"
+   },
+   "answer": "A",
+   "answerText": "Things you can break without touching",
+   "hostNote": "Accept: things you can break that are not objects."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "about": "Extra questions for Akshardham Yatra only. The game also uses the Satsang, Mandirs and Scriptures questions from questions.json. The right answer is options[answer]. img is a file in public/.",
+  "questions": [
+    { "id": "yt-shikhar", "q": "Name the part of the mandir the red arrow is pointing to.", "img": "yatra/shikhar.svg", "options": ["Shikhar", "Garbhagruh", "Pradakshina", "Mandap"], "answer": 0, "explain": "The shikhar is the tall spire above the murtis.", "status": "Needs reviewer check" }
+  ]
+}
