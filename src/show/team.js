@@ -1,6 +1,5 @@
 import { Link } from './link.js';
 import { TEAMS } from './show.js';
-import { GAMES } from './games.js';
 import { esc, stage, clocks, fmt, L, place, ord } from './util.js';
 import { optClass, boardHtml, runBoard, winLine } from './parts.js';
 import { emblem, question, options } from './kbk.js';
@@ -83,7 +82,7 @@ export function mount(root, slug) {
   const msg = (key, a, b = '', color = '', extra = '') => ({ key: key + a + b, html: `<div class="kwait" ${color ? `style="--t:${color}"` : ''}><h1 class="rise">${a}</h1>${b ? `<p class="rise" style="--i:1">${b}</p>` : ''}${extra}</div>` });
   function scene(q) {
     if (!q && S && S.finale && !S.hold) { const p = place(S.teams, me); return msg('finale', p === 1 ? 'You won tonight!' : `${ord(p)} place tonight`, `${fmt(S.teams[me].score)} points. Thank you for playing.`, TEAMS[me].color); }
-    if (!q) return !S ? { key: 'boot', html: '<div class="wait"><div><h1>Connecting</h1></div></div>' } : { key: 'lobby' + S.hold, html: `<div class="wait"><div><h1>${S.hold ? 'Back in a moment' : 'You’re in.'}</h1><p>Watch the big screen. The game appears here when it starts.</p></div><ol class="order">${GAMES.map((x, i) => `<li class="${i ? '' : 'next'}"><b>${i + 1}</b>${x.name}<small>${i ? 'Later' : 'Up first'}</small></li>`).join('')}</ol></div>` };
+    if (!q) return !S ? { key: 'boot', html: '<div class="wait"><div><h1>Connecting</h1></div></div>' } : { key: 'lobby' + S.hold, html: `<div class="wait"><div><h1>${S.hold ? 'Back in a moment' : 'You’re in.'}</h1><p>Watch the big screen. The game appears here when it starts.</p></div></div>` };
     if (S.hold) return msg('hold', 'Back in a moment');
     if (q.id === 'yatra') return yatraTeam(S, me, { locking });
     if (MORE_BY[q.id]) return more.scene(S);
