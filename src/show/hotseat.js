@@ -43,9 +43,8 @@ export class HotSeat {
     this.s.cats = CATS.map((c) => ({ ...c, left: this.free(c.id).length, ok: this.free(c.id).length >= this.s.teams.length, used: this.s.usedCats[c.id] ?? null }));
   }
   setRound() {
-    const s = this.s, n = s.teams.length;
-    // each round starts with a different team, so nobody always goes first
-    s.order = s.teams.map((_, i) => s.teams[(i + s.round) % n]);
+    const s = this.s;
+    s.order = s.teams.slice(); // every round runs Aagna to Bhakti, as the hosts want
     s.ti = 0; s.team = s.order[0]; s.worth = WORTH[s.round]; s.cat = null; s.spin = null;
     s.before = Object.fromEntries(s.teams.map((t) => [t, this.show.team(t).score])); s.bonus = null; s.afterBonus = false;
     this.clearQ(); this.refreshCats();

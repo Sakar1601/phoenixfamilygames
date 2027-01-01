@@ -33,7 +33,7 @@ export class Yatra {
     const teams = show.playing().map((t) => t.id), each = (v) => Object.fromEntries(teams.map((t) => [t, v]));
     const extra = (opts.extra || []).map((q) => ({ id: q.id, cat: 'satsang', text: q.q, img: q.img || null, options: q.options, answer: q.answer, explain: q.explain || '', review: /reviewer/i.test(q.status || '') }));
     this.s = {
-      id: Yatra.id, title: Yatra.title, step: 'intro', teams, order: shuffle(teams, show.rng), ti: 0, team: null, round: 0,
+      id: Yatra.id, title: Yatra.title, step: 'intro', teams, order: teams.slice(), ti: 0, team: null, round: 0,
       rounds: Math.max(1, Math.min(30, opts.turns || 6)), secs: Math.max(15, Math.min(180, opts.secs || 45)),
       pos: each(1), earned: each(0), skip: each(false), alone: each(false), die: 0, dice: [0, 0], move: null, snake: null, ladder: null, out: '', missed: '', arrived: null,
       q: null, clock: null, sel: null, locked: null, res: null, removed: [], solo: false, before: {},

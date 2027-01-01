@@ -39,7 +39,7 @@ test('60 full games: 36 questions, none repeated, scores add up, answer never le
       }
     }
     assert.equal(seen.length, 36); assert.equal(new Set(seen).size, 36); assert.deepEqual(Object.values(turns), [6, 6, 6, 6, 6, 6]);
-    assert.equal(new Set(firsts).size, 6); assert.deepEqual(S.s.teams.map((x) => x.score), exp);
+    assert.deepEqual([...new Set(firsts)], [0]); assert.deepEqual(S.s.teams.map((x) => x.score), exp);
   }
 });
 test('50:50 keeps the right answer, works once, clears a removed choice', () => {
