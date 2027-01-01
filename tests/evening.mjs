@@ -70,7 +70,19 @@ function evening(run) {
         // the Yatra can move points between teams, so its own ledger is the sheet; it may only touch points won in it
         yEarned ||= Object.fromEntries(g().teams.map((x) => [x, 0]));
         for (const x of g().teams) { assert.ok(g().earned[x] >= 0); sheet[x] += g().earned[x] - yEarned[x]; yEarned[x] = g().earned[x]; }
-      } else if (id === 'link' || id === 'category') {
+      } else if (id === 'link') {
+        if (step === 'live') {
+          const correct = S.game.key().correct;
+          for (const p of phones) if (!picks[p.pid] && chance(0.4) && g().step === 'live') { const c = chance(0.55) ? correct : (correct + 1) % 4, value = g().values[g().shown - 1]; S.handle({ t: 'ans', ...p, qid: g().q.id, c }); assert.equal(g().got[p.pid], value); picks[p.pid] = { ok: c === correct, value }; }
+          if (g().step === 'live') { t += 13000; S.tick(); }
+        } else {
+          assert.ok(S.cmd('next'), `${id} next at ${step}`);
+          if (step === 'closed') {
+            for (const tm of g().teams) { const mine = phones.filter((p) => p.team === tm), avg = mine.reduce((n, p) => n + (picks[p.pid]?.ok ? picks[p.pid].value : 0), 0) / mine.length; add(tm, Math.round(avg / 10) * 10); }
+            picks = {};
+          }
+        }
+      } else if (id === 'category') {
         if (step === 'live') {
           const correct = S.game.key().correct;
           for (const tm of g().teams) if (!picks[tm] && chance(0.35) && g().step === 'live') { const c = chance(0.55) ? correct : (correct + 1) % 4, value = g().values[g().shown - 1]; S.handle({ t: 'lock', team: tm, qid: g().q.id, c }); assert.equal(g().locked[tm], value); picks[tm] = { ok: c === correct, value, order: order++ }; }

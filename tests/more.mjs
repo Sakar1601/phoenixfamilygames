@@ -7,7 +7,19 @@ const go = (s) => s.cmd(s.game.primary().cmd);
 const ok = (m) => console.log('ok  ' + m);
 const total = (s) => s.s.teams.map((t) => t.score);
 
-for (const id of ['link', 'category']) {
+{
+  const s = make(); assert(s.cmd('start', { id: 'link', count: 2 }));
+  const join = (pid, team) => s.handle({ t: 'player', pid, team }); join('a', 0); join('b', 0); join('c', 1);
+  go(s); go(s);
+  const g = () => s.game.s, key = () => s.game.key().correct, ans = (pid, team, c) => s.handle({ t: 'ans', pid, team, qid: g().q.id, c });
+  s.handle({ t: 'lock', team: 0, qid: g().q.id, c: key() }); assert.deepEqual(g().got, {}, 'team devices do not answer');
+  ans('a', 0, key()); ans('a', 0, (key() + 1) % 4); now += 9000; s.tick(); ans('b', 0, (key() + 1) % 4);
+  assert.equal(g().step, 'live'); ans('c', 1, key()); assert.equal(g().step, 'closed', 'closes when every phone answered');
+  go(s); assert.deepEqual(total(s).slice(0, 3), [200, 300, 0]);
+  assert(s.cmd('undo')); assert.equal(total(s)[0], 0); go(s); assert.equal(total(s)[0], 200);
+  ok('link: phones, one answer each, team average, earlier worth more, no penalty, undo');
+}
+for (const id of ['category']) {
   const s = make(); assert(s.cmd('start', { id, count: 2 })); go(s); go(s);
   const g = () => s.game.s, key = () => s.game.key().correct;
   assert.equal(g().shown, 1);

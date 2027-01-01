@@ -1,29 +1,31 @@
 // The four last-stretch games on the projector, in the same light look as The Big Guess.
 import { esc, L, fmt, ranked } from '../util.js';
 import * as fx from '../fx.js';
+import { joinUrl, qrSvg } from '../kbk.js';
 import { MORE_BY } from './ids.js';
 import './more.css';
 
 const put = (el, h) => { if (el && el._h !== h) { el._h = h; el.innerHTML = h; } };
 const url = (p) => new URL(p, location.href.split('#')[0]).href;
 const HOW = {
-  link: [['Look', 'Four pictures open one at a time.'], ['Lock', 'Your team device gets one choice. Lock it when you are sure.'], ['Earn', 'Earlier is worth more: 400, 300, 200, 100. First right team gets 100 extra.'], ['Careful', 'A wrong lock costs 100. No lock costs nothing.']],
+  link: [['Join', 'Everyone plays on their own phone. Scan the code.'], ['Look', 'Four pictures open one at a time. You get one answer.'], ['Earn', 'Earlier is worth more: 400, 300, 200, 100.'], ['Together', 'Your team gets the average of its players. A wrong answer costs nothing.']],
   category: [['Read', 'Five words open one at a time.'], ['Lock', 'Your team device gets one choice. Fastest wins.'], ['Earn', 'Earlier is worth more: 500, 400, 300, 200, 100. First right team gets 100 extra.'], ['Careful', 'A wrong lock costs 100. No lock costs nothing.']],
   feud: [['Guess', 'Five popular answers are hidden. Type them on your team device.'], ['Earn', 'The most popular is worth 500, then 400, 300, 200, 100.'], ['Three strikes', 'Three wrong guesses, or time up, ends the turn.'], ['Steal', 'The next team gets one guess.']],
   memory: [['Look', '20 pictures. Only eyes, no phones and no pens.'], ['Write', 'Pictures hide. Write what you remember.'], ['Score', '50 points for each right one, minus 50 for each wrong one.'], ['Round 2', 'The pictures come back with three missing. Name them.']],
 };
 const tint = (t) => `--t:${t.color}`;
 
-export function scene(S) {
+export function scene(S, net) {
   const g = S.game, meta = MORE_BY[g.id], T = g.teams.map((i) => S.teams[i]);
   const head = (sub, right = '', clock = false) => `<div class="ghead" style="--r:${meta.color}"><div class="who"><div><b>${meta.name}</b><span>${sub}</span></div></div><div>${clock ? '<div class="gclock"><span data-clock="main" class="secs"></span></div>' : ''}</div><div class="right"><b>PHOENIX FAMILY GAMES</b><span>${right}</span></div></div>`;
   const title = (k, h, p = '') => ({ key: k, html: `<div class="gc ground mtitle" style="--r:${meta.color}"><div class="bloom"></div><em class="rise">${h[0]}</em><h1 class="rise" style="--i:1">${h[1]}</h1><p class="rise" style="--i:2">${p}</p></div>` });
-  if (g.step === 'intro') return { key: g.id + 'intro', html: `<div class="gc mintro" style="--r:${meta.color}"><h1 class="rise">${meta.name}</h1><div class="how">${HOW[g.id].map(([b, t], i) => `<div class="rise" style="--i:${i + 2}"><em>${i + 1}</em><b>${b}</b><span>${t}</span></div>`).join('')}</div></div>` };
+  const qr = () => `<div class="mqr"><div>${qrSvg(joinUrl(net))}</div><span>Scan to play</span></div>`;
+  if (g.step === 'intro') return { key: g.id + 'intro', html: `<div class="gc mintro" style="--r:${meta.color}"><h1 class="rise">${meta.name}</h1><div class="how">${HOW[g.id].map(([b, t], i) => `<div class="rise" style="--i:${i + 2}"><em>${i + 1}</em><b>${b}</b><span>${t}</span></div>`).join('')}</div>${g.phones ? qr() : ''}</div>` };
   if (g.step === 'final') return final(S, g, meta);
 
   if (g.id === 'link' || g.id === 'category') {
     const link = g.id === 'link', noun = `Puzzle ${g.qn + 1} of ${g.total}`;
-    if (g.step === 'ready') return title(g.id + 'ready' + g.qn, [meta.name, `Puzzle ${g.qn + 1}`], 'Team devices ready. One lock for each team.');
+    if (g.step === 'ready') { const page = title(g.id + 'ready' + g.qn, [meta.name, `Puzzle ${g.qn + 1}`], g.phones ? 'Phones ready. One answer each.' : 'Team devices ready. One lock for each team.'); if (g.phones) page.html = page.html.replace(/<\/div>$/, qr() + '</div>'); return page; }
     const done = g.step === 'reveal';
     const slots = g.values.map((v, i) => `<div class="${link ? 'ltile' : 'crow'}" data-i="${i}"><span class="pv">${v}</span><div class="in"></div></div>`).join('');
     return {
@@ -37,13 +39,15 @@ export function scene(S) {
         });
         if (done) el.querySelectorAll('.gopt').forEach((o, i) => { o.classList.toggle('ok', i === g.res.correct); o.classList.toggle('dim', i !== g.res.correct); });
         el.querySelector('.gpage').classList.toggle('closed', g.step === 'closed');
-        put(el.querySelector('.right span'), g.step === 'live' ? `Lock now for ${g.values[g.shown - 1]} points` : g.step === 'closed' ? 'All locked. Who is right?' : g.res.first != null ? `${esc(S.teams[g.res.first].name)} were first` : 'Nobody got this one');
+        put(el.querySelector('.right span'), g.step === 'live' ? `Lock now for ${g.values[g.shown - 1]} points` : g.step === 'closed' ? 'All locked. Who is right?' : g.phones ? 'Team averages' : g.res.first != null ? `${esc(S.teams[g.res.first].name)} were first` : 'Nobody got this one');
         put(el.querySelector('.mteams'), T.map((t) => {
+          if (done && g.phones) { const r = g.res.rows.find((x) => x.team === t.id); return `<div class="${r.pts ? 'yes' : 'idle'}" style="${tint(t)}"><b>${esc(t.name)}</b><span>${r.right} of ${r.players} right</span><em>+${r.pts}</em></div>`; }
+          if (g.phones) { const n = g.answered[t.id] || 0; return `<div class="${n ? 'in_' : ''}" style="${tint(t)}"><b>${esc(t.name)}</b><span>${n} answered</span></div>`; }
           if (done) { const r = g.res.rows.find((x) => x.team === t.id); return `<div class="${r.ok ? 'yes' : r.c == null ? 'idle' : 'no'}" style="${tint(t)}"><b>${esc(t.name)}</b><span>${r.c == null ? 'No lock' : L[r.c]}</span><em>${r.pts > 0 ? '+' : ''}${r.pts}</em></div>`; }
           const v = g.locked[t.id]; return `<div class="${v ? 'in_' : ''}" style="${tint(t)}"><b>${esc(t.name)}</b><span>${v ? 'Locked' : 'Thinking'}</span></div>`;
         }).join(''));
       },
-      mount: () => { if (done && g.res.rows.some((r) => r.ok)) setTimeout(() => fx.cannons(g.res.first != null ? S.teams[g.res.first].color : meta.color), 500); },
+      mount: () => { if (done && g.res.rows.some((r) => r.ok || r.pts)) setTimeout(() => fx.cannons(g.res.first != null ? S.teams[g.res.first].color : meta.color), 500); },
     };
   }
 

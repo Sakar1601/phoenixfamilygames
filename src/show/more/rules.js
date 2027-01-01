@@ -47,18 +47,19 @@ class Pick extends Base {
     const C = this.constructor, n = clamp(opts.count, 1, C.data.puzzles.length, 5);
     const deck = draw(C.data.puzzles, n, opts.used || [], show.rng).sort((a, b) => (a.difficulty === 'hard') - (b.difficulty === 'hard'));
     const gap = clamp(opts.gap, 4, 20, 8);
-    this.begin({ total: deck.length, values: C.values, gap, penalty: opts.penalty === false ? 0 : WRONG_COST, bonus: FIRST_BONUS, shown: 0, locked: {}, res: null, q: null }, { deck, used: [...(opts.used || [])], picks: {}, points: {} });
+    this.begin({ total: deck.length, values: C.values, gap, penalty: opts.penalty === false ? 0 : WRONG_COST, bonus: FIRST_BONUS, shown: 0, locked: {}, res: null, q: null, phones: !!C.phones, got: {}, answered: {} }, { deck, used: [...(opts.used || [])], picks: {}, points: {}, roster: {} });
   }
   item() { return this.h.deck[this.s.qn]; }
   timed() { return this.s.step === 'live'; }
   open(i) {
     const s = this.s;
-    s.qn = i; s.step = 'ready'; s.shown = 0; s.locked = {}; s.res = null; s.q = null; this.h.picks = {};
+    s.qn = i; s.step = 'ready'; s.shown = 0; s.locked = {}; s.got = {}; s.answered = {}; s.res = null; s.q = null; this.h.picks = {}; this.h.roster = {};
   }
   ask() {
     const s = this.s, p = this.item();
     s.q = { id: p.id, text: p.question || 'What is the category?', opts: Object.values(p.options), clues: [] };
     this.h.used.push(p.id); s.step = 'live'; this.clue();
+    if (s.phones) this.h.roster = this.show.roster(s.teams);
   }
   clue() {
     const s = this.s, p = this.item(); if (s.shown >= p.clues.length) return false;
@@ -69,6 +70,9 @@ class Pick extends Base {
   close() { stop(this.s.clock, this.now); this.s.step = 'closed'; return true; }
   reveal() {
     const s = this.s, p = this.item(), correct = Object.keys(p.options).indexOf(p.answer);
+    // the pictures' captions and what each one means come out with the answer
+    const clues = p.clues.map((c) => (c.image ? { img: `media/link/${c.image}`, cap: c.shows, why: c.meaning } : { text: c.text }));
+    if (s.phones) { this.scorePhones(correct); s.q.clues = clues; s.shown = p.clues.length; s.res.note = this.constructor.note(p); s.step = 'reveal'; return; }
     let first = null;
     const rows = s.teams.map((team) => {
       const k = this.h.picks[team], ok = !!k && k.c === correct;
@@ -76,14 +80,33 @@ class Pick extends Base {
     });
     rows.filter((r) => r.ok).sort((a, b) => a.order - b.order).slice(0, 1).forEach((r) => { r.bonus = s.bonus; first = r.team; });
     rows.forEach((r) => { r.pts = this.add(r.team, r.ok ? r.value + r.bonus : r.c == null ? 0 : -s.penalty); this.h.points[r.team] = (this.h.points[r.team] || 0) + r.pts; });
-    // the pictures' captions and what each one means come out with the answer
-    s.q.clues = p.clues.map((c) => (c.image ? { img: `media/link/${c.image}`, cap: c.shows, why: c.meaning } : { text: c.text }));
+    s.q.clues = clues;
     s.shown = p.clues.length;
     s.res = { correct, first, rows, note: this.constructor.note(p) }; s.step = 'reveal';
   }
+  // Phone play, as in The Big Guess: a team gets the average of its players. An earlier answer is worth more.
+  answer(m) {
+    const s = this.s;
+    if (!s.phones || s.step !== 'live' || !s.q || m.qid !== s.q.id || typeof m.pid !== 'string' || m.pid.length >= 40 || !s.teams.includes(m.team) || this.h.picks[m.pid] || ![0, 1, 2, 3].includes(m.c)) return false;
+    const value = s.values[s.shown - 1];
+    this.h.picks[m.pid] = { c: m.c, team: m.team, value }; this.h.roster[m.pid] = m.team; this.show.players[m.pid] = { team: m.team, at: this.now };
+    s.got[m.pid] = value; s.answered[m.team] = (s.answered[m.team] || 0) + 1; s.locked[m.team] = value;
+    if (Object.keys(this.h.roster).every((pid) => this.h.picks[pid])) this.close();
+    return true;
+  }
+  scorePhones(correct) {
+    const s = this.s, who = {};
+    for (const [pid, team] of Object.entries(this.h.roster)) { const a = this.h.picks[pid], ok = !!a && a.c === correct; who[pid] = { team, ok, sent: !!a, value: ok ? a.value : 0 }; }
+    const rows = s.teams.map((team) => {
+      const mine = Object.values(who).filter((x) => x.team === team), avg = mine.length ? mine.reduce((n, x) => n + x.value, 0) / mine.length : 0;
+      return { team, players: mine.length, right: mine.filter((x) => x.ok).length, pts: this.add(team, Math.round(avg / 10) * 10) };
+    });
+    rows.forEach((r) => { this.h.points[r.team] = (this.h.points[r.team] || 0) + r.pts; });
+    s.res = { correct, first: null, rows, who };
+  }
   team(m) {
     const s = this.s;
-    if (m.t !== 'lock' || s.step !== 'live' || !s.q || m.qid !== s.q.id || !s.teams.includes(m.team) || this.h.picks[m.team] || ![0, 1, 2, 3].includes(m.c)) return false;
+    if (s.phones || m.t !== 'lock' || s.step !== 'live' || !s.q || m.qid !== s.q.id || !s.teams.includes(m.team) || this.h.picks[m.team] || ![0, 1, 2, 3].includes(m.c)) return false;
     this.h.picks[m.team] = { c: m.c, value: s.values[s.shown - 1], order: Object.keys(this.h.picks).length }; s.locked[m.team] = s.values[s.shown - 1];
     if (Object.keys(this.h.picks).length >= s.teams.length) this.close();
     return true;
@@ -119,7 +142,7 @@ class Pick extends Base {
   key() { const p = this.item(); return p && { text: p.question || 'What is the category?', correct: Object.keys(p.options).indexOf(p.answer), opts: Object.values(p.options), note: this.constructor.note(p), clues: p.clues, picks: this.h.picks }; }
 }
 export class LinkGame extends Pick {
-  static id = 'link'; static title = MORE_BY.link.name; static data = link; static values = [400, 300, 200, 100]; static noun = 'picture';
+  static id = 'link'; static title = MORE_BY.link.name; static data = link; static values = [400, 300, 200, 100]; static noun = 'picture'; static phones = true;
   static note(p) { return [p.hostNote, p.clues.map((c) => `${c.shows}: ${c.meaning}`).join('. ') + '.'].filter(Boolean).join(' '); }
 }
 export class CategoryGame extends Pick {

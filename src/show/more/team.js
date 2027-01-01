@@ -53,6 +53,8 @@ export function makeMoreTeam({ link, getS, me, redraw }) {
       };
     }
 
+    if (g.phones) return wait('ph' + g.qn + g.step, g.step === 'reveal' ? 'Look at the big screen' : 'Use your own phone', g.step === 'reveal' ? '' : 'Scan the code on the big screen and answer there.', meta.color);
+
     // link and category
     if (g.step === 'ready') return wait('pr' + g.qn, `Puzzle ${g.qn + 1}`, 'One lock only. Agree first, then lock.', meta.color);
     return {

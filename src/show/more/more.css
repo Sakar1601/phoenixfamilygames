@@ -96,3 +96,6 @@ body.mg h1, body.mg h2, body.mg p { margin: 0; font-weight: 800; color: inherit;
 @media (orientation: portrait) { .mlap.mpickt .choices { grid-template-columns: 1fr; } .mlap.mpickt .choices button { min-height: 76px; font-size: 24px; } .mlap.mpickt .clues { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } .mlap.mpickt .clues img { width: 100%; } .mlap.mpickt .clues span { text-align: center; font-size: 24px; } }
 /* on the reveal the team cards grow, so the five words close up to leave the answers clear */
 .mpick.k-category.done .crows { gap: calc(5 * var(--u)); } .mpick.k-category.done .crows .crow { height: calc(36 * var(--u)); } .mpick.k-category.done .crows .in b { font-size: calc(25 * var(--u)); }
+/* the join code for phone play */
+.mqr { display: flex; flex-direction: column; align-items: center; gap: calc(8 * var(--u)); font-weight: 800; font-size: calc(22 * var(--u)); z-index: 1; }
+.mqr > div { width: calc(180 * var(--u)); padding: calc(10 * var(--u)); background: #fff; border-radius: calc(14 * var(--u)); } .mqr svg { display: block; width: 100%; height: auto; } .mqr span { color: inherit; }
