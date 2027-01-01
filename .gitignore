@@ -8,3 +8,4 @@ public/media/*
 !public/media/.gitkeep
 !public/media/link/
 !public/media/link/**
+.env*
