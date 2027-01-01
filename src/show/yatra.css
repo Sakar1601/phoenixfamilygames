@@ -30,3 +30,16 @@
 .ygift { display: grid; grid-template-columns: 1fr 1fr; gap: calc(14 * var(--u)); width: min(100%, calc(640 * var(--u))); } .ygift button { border-bottom: calc(6 * var(--u)) solid var(--t); }
 .yq:has(.ypic) .kq > span { min-height: calc(84 * var(--u)); }
 .ydice { display: flex; gap: calc(22 * var(--u)); justify-content: center; } .ydice .ydie.rolling + .ydie.rolling { animation-direction: reverse; }
+/* the snake or ladder in play stands out */
+.yframe { position: relative; }
+.yboard [data-k] { cursor: pointer; transition: opacity .4s ease; }
+.yboard.focus [data-k]:not(.hot) { opacity: .28; }
+.yboard [data-k].hot { animation: yglow .7s ease-in-out infinite alternate; }
+@keyframes yglow { from { filter: drop-shadow(0 0 3px #fff6c8); } to { filter: drop-shadow(0 0 18px #ffd447); } }
+.ygoal { fill: #ffd447; fill-opacity: .35; stroke: #fff; stroke-width: 7; pointer-events: none; animation: yblink .6s ease-in-out infinite alternate; }
+@keyframes yblink { to { fill-opacity: .75; } }
+.yinfo { position: absolute; left: 10%; right: 10%; top: 36%; z-index: 2; display: flex; flex-direction: column; gap: .4em; padding: calc(22 * var(--u)); border-radius: calc(18 * var(--u)); border: calc(5 * var(--u)) solid var(--kok); background: var(--kcard); color: var(--kink); font: inherit; font-size: calc(22 * var(--u)); text-align: center; cursor: pointer; }
+.yinfo[hidden] { display: none; } .yinfo.bad { border-color: var(--kno); } .yinfo b { font-size: calc(34 * var(--u)); }
+.yteam { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(10 * var(--u)); text-align: center; padding: 8px; }
+.yteam .yframe { height: auto; width: min(100%, 62dvh); flex: 0 1 auto; }
+.yteam .yroll { font-size: calc(34 * var(--u)) !important; padding: calc(16 * var(--u)) calc(48 * var(--u)) !important; margin-top: 6px; }

@@ -60,6 +60,7 @@ export class Show {
     switch (name) {
       case 'start': {
         const G = GAMES[a.id]; if (!G || this.playing().length < 2) return false;
+        if (this.game?.h?.used) this.used = this.game.h.used;
         try { this.game = new G({ show: this, bank: this.bank, opts: { ...a, used: this.used } }); } catch { return false; } opening(this.game, this.playing()); s.phase = 'game'; s.hold = false; s.finale = false; this.note(`${G.title} started`); return true;
       }
       case 'endGame': if (!this.game) return false; this.used = this.game.h.used; this.game = null; s.phase = 'lobby'; this.note('Back to the lobby'); return true;

@@ -13,12 +13,29 @@ const put = (el, h) => { if (el && el._h !== h) { el._h = h; el.innerHTML = h; }
 const url = (src) => esc(new URL(src, location.origin + location.pathname).href);
 const turnLine = (g) => `Turn ${g.round + 1} of ${g.rounds}`;
 
+// a tapped snake or ladder explains itself over the board for a few seconds
+function makeBoard(frame) {
+  const tip = document.createElement('button'); tip.type = 'button'; tip.className = 'yinfo'; tip.hidden = true;
+  let t; tip.onclick = () => { tip.hidden = true; };
+  const b = board({ onPick: (x) => { tip.className = 'yinfo ' + (x.good ? 'good' : 'bad'); tip.innerHTML = `<b>${x.title}</b><span>${x.line}</span><span>${x.text}</span>`; tip.hidden = false; clearTimeout(t); t = setTimeout(() => { tip.hidden = true; }, 7000); } });
+  frame.append(b.svg, tip);
+  return b;
+}
+const LAND = ['snake', 'gift', 'slid', 'ladder'];
+// puts the tokens down, with the walk along a snake or up a ladder
+function settle(b, S, at) {
+  const g = S.game, turn = `${g.round}.${g.ti}`;
+  const name = LAND.includes(g.step) ? (g.step === 'ladder' ? g.ladder?.name : g.snake?.name) : null;
+  const trip = g.step === 'slid' ? { id: g.team, name, key: 's' + turn, delay: 200 } : g.step === 'ladder' ? { id: g.team, name, key: 'l' + turn, delay: 900 } : null;
+  b.place(g.teams.map((id) => ({ id, name: S.teams[id].name, color: S.teams[id].color, at: g.step === 'ladder' && id === g.team ? g.ladder.to : at(id) })), { active: g.team, slide: g.step === 'slid' || g.step === 'gift', trip, hot: name });
+}
+
 // The board stays on screen between turns, so tokens can walk and slide.
 function boardScene(S, link) {
   return {
     key: 'yboard', html: '<div class="yshow"><div class="yframe"></div><div class="yside"></div></div>',
     mount(el) {
-      el._b = board(); el.querySelector('.yframe').append(el._b.svg);
+      el._b = makeBoard(el.querySelector('.yframe'));
       // walks the token one tile at a time, in step with the console's clock
       el._t = setInterval(() => { if (!el.isConnected) return clearInterval(el._t); el._walk?.(); }, 60);
     },
@@ -27,7 +44,7 @@ function boardScene(S, link) {
       el._walk = () => {
         const moving = g.step === 'move', since = moving ? link.now() - g.move.at : 0;
         const at = (id) => (moving && id === g.team ? Math.min(g.move.to, g.move.from + Math.max(0, Math.floor((since - ROLL_MS) / STEP_MS) + 1)) : g.pos[id]);
-        el._b.place(g.teams.map((id) => ({ id, name: S.teams[id].name, color: S.teams[id].color, at: at(id) })), { active: g.team, slide: g.step === 'slid' || g.step === 'gift' });
+        settle(el._b, S, at);
         const rolling = moving && since < ROLL_MS, t = S.teams[g.team], n = esc(t.name);
         const tumble = Math.floor(since / 90), face = rolling ? [1 + (tumble % 6), 1 + ((tumble + 3) % 6)] : g.die ? g.dice : [6, 6];
         const card = g.step === 'snake' || g.step === 'gift' ? `<div class="ycard bad"><h2>Snake of ${esc(g.snake.name)}</h2><p>${esc(g.snake.text)}</p><small>${g.step === 'gift' ? `${n} are choosing a team` : `Slide from ${g.snake.from} to ${g.snake.to}`}</small></div>`
@@ -64,6 +81,24 @@ export function yatraScreen(S, link) {
   return boardScene(S, link);
 }
 
+// Between questions a laptop shows the board too, so the team can tap the snakes and ladders.
+function teamBoard(S, me) {
+  return {
+    key: 'yteam', html: '<div class="yteam"><div class="ythead"></div><div class="yframe"></div><p class="ymut">Tap a snake or a ladder to see what it does.</p></div>',
+    mount(el) { el._b = makeBoard(el.querySelector('.yframe')); },
+    update(el, S) {
+      const g = S.game; if (!g || g.id !== 'yatra') return;
+      const t = S.teams[g.team], my = g.team === me, n = esc(t.name), who = my ? 'You' : n;
+      const h = g.step === 'roll' ? (my ? `<h1>Your turn</h1><button class="tap go yroll" data-a="roll">Roll both dice</button>` : `<h1>${n} are rolling</h1>${g.order[(g.ti + 1) % g.order.length] === me ? '<p>You are next.</p>' : ''}`)
+        : g.step === 'move' ? `<h1>${who} rolled ${g.die} (${g.dice[0]} + ${g.dice[1]})</h1>`
+          : g.step === 'ladder' ? `<h1 style="color:#35D07F">Ladder of ${esc(g.ladder.name)}!</h1><p>${my ? 'Climb, then answer your question.' : `${n} climb to ${g.ladder.to}.`}</p>`
+            : `<h1 style="color:#FF6B6B">${g.step === 'snake' ? `Snake of ${esc(g.snake.name)}` : esc(g.snake.name)}</h1><p>${esc(g.step === 'snake' ? g.snake.text : g.out)}</p>`;
+      put(el.querySelector('.ythead'), h);
+      settle(el._b, S, (id) => g.pos[id]);
+    },
+  };
+}
+
 // What a team's laptop shows. Only the team on turn gets anything to press.
 export function yatraTeam(S, me, { locking }) {
   const g = S.game, t = S.teams[g.team], my = g.team === me, n = esc(t.name);
@@ -72,11 +107,7 @@ export function yatraTeam(S, me, { locking }) {
   switch (g.step) {
     case 'intro': return msg('intro', 'Akshardham Yatra', 'Roll when it is your turn, then answer', '#F5C451');
     case 'final': return msg('final', esc(winLine(S)), `Your team has ${fmt(S.teams[me].score)} points`, S.teams[me].color);
-    case 'roll': return my ? { key: `yroll${g.round}.${g.ti}`, html: `<div class="kwait" style="--t:${t.color}"><h1 class="rise">Your turn</h1><button class="tap go yroll" data-a="roll">Roll both dice</button><p>You are on tile ${g.pos[me]}.</p></div>` } : msg('wait', `${n} are rolling`, g.order[(g.ti + 1) % g.order.length] === me ? 'You are next.' : 'Watch the big screen.');
-    case 'move': return msg('move', `${my ? 'You' : n} rolled ${g.die} (${g.dice[0]} + ${g.dice[1]})`, 'Watch the big screen.');
-    case 'ladder': return msg('ladder', `Ladder of ${esc(g.ladder.name)}!`, my ? 'Climb, then answer your question.' : `${n} climb to ${g.ladder.to}.`, '#35D07F');
-    case 'snake': return msg('snake', `Snake of ${esc(g.snake.name)}`, esc(g.snake.text), '#FF6B6B');
-    case 'slid': return msg('slid', esc(g.snake.name), esc(g.out), '#FF6B6B');
+    case 'roll': case 'move': case 'ladder': case 'snake': case 'slid': return teamBoard(S, me);
     case 'gift': return my ? { key: 'ygift' + g.round + g.ti, html: `<div class="kwait"><h1>Gift 100 points to</h1><div class="ygift">${g.teams.filter((id) => id !== me).map((id) => `<button class="tap" data-a="gift" data-id="${id}" style="--t:${S.teams[id].color}">${esc(S.teams[id].name)}</button>`).join('')}</div></div>` } : msg('gift', `${n} are choosing`, 'Irshya: they must gift points.');
   }
   if (!my) return msg('q', g.step === 'reveal' ? n : `${n} are answering`, g.step === 'reveal' ? (g.res.ok ? `got it right, +${g.res.pts}` : 'did not get it') : 'Watch the big screen.');

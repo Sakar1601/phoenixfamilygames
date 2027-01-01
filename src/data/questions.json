@@ -360,22 +360,6 @@
       "use": "snake",
       "category": "Logic",
       "difficulty": 3,
-      "q": "A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost?",
-      "options": [
-        "$0.10",
-        "$0.05",
-        "$0.15",
-        "$0.01"
-      ],
-      "answer": 1,
-      "explain": "If the ball is $0.05, the bat is $1.05 and the total is $1.10.",
-      "id": "Q023",
-      "status": "Standard fact, spot-check"
-    },
-    {
-      "use": "snake",
-      "category": "Logic",
-      "difficulty": 3,
       "q": "Lily pads on a lake double in size every day, and they cover the whole lake on day 48. On which day did they cover half the lake?",
       "options": [
         "Day 24",

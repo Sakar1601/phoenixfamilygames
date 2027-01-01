@@ -25,11 +25,11 @@ export class BigGuess {
     this.show = show;
     if (saved) { this.s = saved.s; this.h = saved.h; return; }
     const per = Math.max(1, Math.min(10, opts.per || 5)), deck = {};
-    for (const r of ROUNDS) { const list = shuffle((opts.deck || []).filter((q) => q.kind === r.id), show.rng).slice(0, per); if (list.length) deck[r.id] = list; }
+    for (const r of ROUNDS) { const seen = opts.used || [], all = shuffle((opts.deck || []).filter((q) => q.kind === r.id), show.rng), list = [...all.filter((q) => !seen.includes(q.id)), ...all.filter((q) => seen.includes(q.id))].slice(0, per); if (list.length) deck[r.id] = list; }
     const rounds = Object.keys(deck); if (!rounds.length) throw new Error('No questions are ready');
     this.s = { id: BigGuess.id, title: BigGuess.title, step: 'intro', teams: show.playing().map((t) => t.id), rounds, round: 0, qn: 0, total: deck[rounds[0]].length, kind: rounds[0], secs: Math.max(10, Math.min(90, opts.secs || 20)), tiles: [], more: false, media: null, bonus: null, before: {}, start: {} };
     this.s.before = this.scores();
-    this.h = { deck, used: opts.used || [], b: null };
+    this.h = { deck, used: [...(opts.used || [])], b: null };
   }
   get now() { return this.show.now(); }
   scores() { return Object.fromEntries(this.s.teams.map((t) => [t, this.show.team(t).score])); }
@@ -38,6 +38,7 @@ export class BigGuess {
   // puts the question on the screens and starts the clock
   ask() {
     const s = this.s, q = this.q(), order = shuffle([0, 1, 2, 3], this.show.rng);
+    this.h.used.push(q.id);
     this.h.b = { correct: order.indexOf(0), opts: order.map((i) => q.options[i]), ans: {}, roster: this.show.roster(s.teams), explain: q.explain || '' };
     const secs = s.kind === 'kirtan' ? Math.round(s.secs * 1.5) : s.secs;
     s.bonus = { n: s.qn + 1, worth: GUESS_WORTH, q: { id: q.id, text: ROUND[s.kind].prompt, opts: this.h.b.opts, emoji: q.emoji || '' }, clock: stopped(secs * 1000), got: {}, answered: {}, res: null };
