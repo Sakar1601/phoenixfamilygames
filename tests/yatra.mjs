@@ -40,7 +40,7 @@ test('200 games finish, scores stay honest, earlier games are never touched, ans
 test('two dice: every total is the sum, 2 to 12, and the token moves that far', () => {
   const seen = new Set();
   for (let run = 1; run <= 300; run++) {
-    const S = mk(run); start(S); S.cmd('next'); S.cmd('roll'); const g = S.game.s;
+    const S = mk(run * 104729); start(S); S.cmd('next'); S.cmd('roll'); const g = S.game.s;
     assert.equal(g.dice.length, 2); for (const d of g.dice) assert.ok(d >= 1 && d <= 6);
     assert.equal(g.die, g.dice[0] + g.dice[1]); assert.equal(g.move.to, 1 + g.die); seen.add(g.die);
   }
